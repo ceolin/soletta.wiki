@@ -6,4 +6,4 @@
  * [C API](http://solettaproject.github.io/docs/c-api/)
 
 # Hardware
-* Galileo Gen2
+* [Galileo Gen2]
