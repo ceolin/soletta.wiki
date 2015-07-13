@@ -1,0 +1,112 @@
+# Pre-requisites
+ * Yocto SDK for Galileo installed in the host computer, There are two SDK options:
+   * **Galileo Official SDK**:
+     * Allows you to use (and test) soletta without the need of a custom Galileo image SD card
+     * Instructions on how to create Galileo SDK can be found [here]
+       (http://download.intel.com/support/processors/quark/sb/quark_bsp_buildandswuserguide_329687_006.pdf)
+     * You will also need Python 3 installed in the host computer (and some additional Python packages)
+       <TODO add list of additional packages here>
+   * **Soletta Custom Image** (to be provided soon):
+     * The advantage is that Soletta will be already installed in the image accompanying the SDK.
+       So this instructions are only needed if you want to override the installation
+       (which is good when developing Soletta itself).
+ * Know how to send files to Galileo board
+ * Know how to connect to [Galileo's linux terminal](https://communities.intel.com/thread/46335)
+
+# Compiling Soletta
+Once the SDK is installed, it's time to setup a terminal to point to the right
+tools and paths needed to cross-compile Soletta.
+ 
+`[host]$ source <SDK_PATH>/environment-setup-i586-poky-linux-uclibc`
+
+If the official SDK is being used, follow the steps found [here](#galileos-official-sdk-tricks) before proceed.
+
+```
+[host]$ export TARGETCC=$CC
+[host]$ export TARGETAR=$AR
+[host]$ unset PKG_CONFIG_PATH
+```
+
+## Galileo Configuration
+Now is necessary to change Soletta's options to match Galileo restrictions.  
+To access the configuration menu:
+```
+[host]$ make menuconfig
+```
+Because of the environment changes made by SDK, this may fail. If so, open a new terminal and make just this
+step on it.
+
+Go to **Flow Based Programming (FBP)** --> **Node Types**  
+If **Node type: udev** is present, deselect it.
+
+### If the Official SDK is used
+Go to **Core Library** --> **Mainloop** and select **Posix** (if not 'Posix' already.
+Go to **Flow Based Programming (FBP)** --> and deselect **Resolver conffile**
+
+### Optional: Remove unnecessary *Pin Multiplexers*
+Go to **Core Library** --> **Pin Multiplexer** and leave only your board selected.
+
+Save the changes and exit the configuration menu.
+
+## Building
+Now a simple `make` will build Soletta:
+```
+[host]$ make
+```
+You can use `-j` option to compile faster. Check make's manual for more info (`man make`).
+
+# Installing
+Inside Soletta's directory. First, install soletta in a temporary path:
+```
+[host]$ make install DESTDIR=<TMP_PATH>
+```
+
+Pack everything:
+```
+[host]$ cd <TMP_PATH>
+[host]$ tar cvf soletta.tar *
+```
+
+Copy `soletta.tar` to Galileo root dir and connect to Galileo.
+Then:
+```
+[root@galileo]$ cd /
+[root@galileo]$ tar xvf soletta.tar
+```
+And Soletta should be successfully installed!
+
+**Important**: If you are using the official SDK and didn't booted from a SD card image, the installation won't persist if you turn off/reboot your board.
+
+# Running 'simple.fbp' sample
+
+To make sure that the installation is ok, copy the sample found in `<SOLETTA_SRC_DIR>/src/samples/flow/basics/simple.fbp` to Galileo
+and try to execute:
+```
+[root@galileo]$ sol-fbp-runner simple.fbp
+```
+And check if the output is displayed without errors.
+
+# References
+* [Galileo Board User Guide](http://download.intel.com/support/processors/quark/sb/quark_bsp_buildandswuserguide_329687_006.pdf)
+* [Connection to Galileo](https://communities.intel.com/thread/46335)
+* [Galileo Software Download](https://downloadcenter.intel.com/download/23171/Intel-Galileo-software-package)
+
+# Appendix
+## Galileo's official SDK tricks
+Unfortunately, a few extra steps are needed in order to fulfil Soletta's build requirements.
+A detailed explanation about each change can be found in the sections bellow.
+```
+[host]$ export PYTHONHOME=/usr
+```
+It's recommended to create either a function or script to reproduce those steps instead of
+permanently apply the changes to `<SDK_INSTALL_PATH>/environment-setup-i586-poky-linux-uclibc`.
+
+### Modify 'PYTHONHOME'
+Soletta use several tools written in Python 3 during a sort of pre-build stage and
+Galileo official SDK setup the environment to use Python 2.7.3 that won't work with
+Soletta tools. To fix this, we will modify PYTHONHOME so the Python installed in the
+host computer is used instead of the one provided by the SDK:
+```diff
+- export PYTHONHOME=<SDK_INSTALL_PATH>/sysroots/x86_64-pokysdk-linux/usr
++ export PYTHONHOME=/usr
+```
