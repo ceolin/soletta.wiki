@@ -9,7 +9,7 @@ Signed-off-by: Random J Developer <random@developer.example.org>
 
 ## Coding Style
 
-We follow a style defined in 'uncrustify' [schema](https://github.com/solettaproject/soletta/blob/master/data/schemas/uncrustify.schema). It's all specified in there, but the summary is **similar to linux, but uses 4 spaces and no tabs**. One can **check the style** using our [tools/check-style.py](https://github.com/solettaproject/soletta/blob/master/tools/check-style.py). See [[GIT Hooks|Contributing#git-hooks]] below.
+We follow a style defined in 'uncrustify' (version 0.60 required) [schema](https://github.com/solettaproject/soletta/blob/master/data/schemas/uncrustify.schema). It's all specified in there, but the summary is **similar to linux, but uses 4 spaces and no tabs**. One can **check the style** using our [tools/check-style.py](https://github.com/solettaproject/soletta/blob/master/tools/check-style.py). See [[GIT Hooks|Contributing#git-hooks]] below.
 
 ## License
 
