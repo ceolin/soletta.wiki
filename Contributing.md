@@ -48,4 +48,4 @@ exit 0
 
 Save this as `.git/hooks/pre-commit` and remember to make it executable (`chmod +x .git/hooks/pre-commit`).
 
-Notice that check-style.py requires uncrustify version 0.60.
+Notice that check-style.py requires [[uncrustify]] version 0.60.
