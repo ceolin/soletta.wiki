@@ -6,6 +6,16 @@ Initially supporting neural networks and fuzzy logic learning, using well establ
 
 See [[Getting Started on SML]] for a tutorial.
 
+# Introduction to Machine Learning
+
+## Neural Networks
+
+## Fuzzy Logic
+
+# Introduction to Soletta Machine Learning
+
+## Engines Comparison
+
 # Code
 
 Code is hosted at [GitHub](https://github.com/solettaproject/soletta-machine-learning) under BSD 3-clauses license.
