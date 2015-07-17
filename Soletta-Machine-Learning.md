@@ -6,4 +6,4 @@ Initially supporting neural networks and fuzzy logic learning, using well establ
 
 # Code
 
-Code is hosted at [github](https://github.com/solettaproject/soletta-machine-learning) under BSD - 3 clauses license.
+Code is hosted at [github](https://github.com/solettaproject/soletta-machine-learning) under BSD 3-clauses license.
