@@ -4,6 +4,8 @@ Soletta Project is a framework for making IoT devices. With Soletta Project's li
 
 Portable and scalable, it abstracts details of hardware and OS, enabling developers to reuse their code and knowledge on different targets.
 
+More details about it can be found on [README](https://github.com/solettaproject/soletta/blob/master/README.md)
+
 # Community
  * IRC: #soletta (freenode)
  * Mail lists: http://lists.solettaproject.org
@@ -15,3 +17,10 @@ See [[Contributing]]
 # Documentation
 
 See [[Documentation]]
+
+# Repositories
+
+Soletta Project has some components, provided by different repositories:
+ * Soletta - [repo](https://github.com/solettaproject/soletta)
+ * Soletta Visual Editor - [repo](https://github.com/solettaproject/soletta-visual-editor)
+ * [[Soletta Machine Learning]] - [repo](https://github.com/solettaproject/soletta-machine-learning)
