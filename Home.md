@@ -24,3 +24,5 @@ Soletta Project has some components, provided by different repositories:
  * Soletta - [repo](https://github.com/solettaproject/soletta)
  * Soletta Visual Editor - [repo](https://github.com/solettaproject/soletta-visual-editor)
  * [[Soletta Machine Learning]] - [repo](https://github.com/solettaproject/soletta-machine-learning)
+
+[Full list](https://github.com/solettaproject)
