@@ -3,4 +3,4 @@
 * [[Logic constructs on Soletta flows]]
 
 # C Programming
- * [C API](http://solettaproject.github.io/docs/docs/)
+ * [C API](http://solettaproject.github.io/docs/c-api/)
