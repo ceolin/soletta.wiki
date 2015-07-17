@@ -10,6 +10,7 @@ For instructions on how to use machine learning on flows written with Soletta, s
  * [Modeling the solution](modeling-the-solution)
  * [Coding](#coding)
  * [Fine tunning](#fine-tuning)
+ * [Code samples](#code-samples)
 
 # Building
 
@@ -84,3 +85,16 @@ If you prefer, it's possible to build it online
     $ make doc
 
 It depends on [Doxygen](http://www.stack.nl/~dimitri/doxygen/)
+
+# Code samples
+
+There is a directory inside soletta-machine-learning repository with a few code samples:
+
+    $ cd machine-learning/examples/
+
+List:
+ * [Simple input/output](https://github.com/solettaproject/soletta-machine-learning/blob/master/examples/example_in_out.c)
+ * [Simple neural network](https://github.com/solettaproject/soletta-machine-learning/blob/master/examples/example_ann.c)
+ * [Light dimmer](https://github.com/solettaproject/soletta-machine-learning/blob/master/examples/example_simple_dimmer.c)
+ * [Air conditioner](https://github.com/solettaproject/soletta-machine-learning/blob/master/examples/example_air_conditioner.c)
+ * [Foosball score](https://github.com/solettaproject/soletta-machine-learning/blob/master/examples/foosball_example.c)
