@@ -8,4 +8,4 @@ See [[Getting Started on SML]] for a tutorial.
 
 # Code
 
-Code is hosted at [github](https://github.com/solettaproject/soletta-machine-learning) under BSD 3-clauses license.
+Code is hosted at [GitHub](https://github.com/solettaproject/soletta-machine-learning) under BSD 3-clauses license.
