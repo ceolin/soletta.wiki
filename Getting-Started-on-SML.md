@@ -2,7 +2,7 @@
 
 If you're new to Soletta Machine Learning (SML), here are a few steps to create a simple software using its [C API](http://solettaproject.github.io/docs/sml-api/). 
 
-See [[Soleta Machine Learning]] for a introduction to the project and learn a bit about machine learning.
+See [[Soletta Machine Learning]] for a introduction to the project and learn a bit about machine learning.
 
 For instructions on how to use machine learning on flows written with Soletta, see [[How to add machine learning to flows]]
 
