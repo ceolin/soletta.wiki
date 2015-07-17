@@ -60,7 +60,7 @@ The SML main flow consist in the following steps:
  * [Create the inputs and outputs variables](#add-variables)
  * [Register the read callback](#register-read-callback)
  * [Register the change callback](#register-change-callback)
- * [Read the variable value, set it in SML and call process()](call-process)
+ * [Read the variable value, set it in SML and call process()](#call-process)
 
 ## Choose engines
 
