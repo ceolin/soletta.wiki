@@ -16,7 +16,7 @@ See [[Contributing]]
 
 # Documentation
 
-See [[Documentation]]
+See [[Documentation]] and [[Presentations]]
 
 # Repositories
 
