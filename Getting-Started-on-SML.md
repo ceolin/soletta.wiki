@@ -79,6 +79,7 @@ This instance will be used to add variables, receive values, and process this da
 
     #include <sml.h>
     #include <sml_fuzzy.h>
+    #include <stdio.h>
     
     int 
     main(int argc, char **argv) {
@@ -133,11 +134,87 @@ We don't need to explicitly delete this variables or terms later, since it'll be
 
 ## Register read callback
 
+It's required to set a read callback. This function will be called at each processing cycle to update variables values. Inside _main()_, after creating sml instance.
+
+    sml_set_read_callback(sml, read_cb, NULL);
+
+Third argument is a pointer for any data that may be needed by this function.
+
+So in this function the values of presence sensor and light must to be fetched. It could be done via [GPIO](), [OIC](), or any other way, depending in your product. It may be synchronous or asynchronous.
+But it's out of scope for this tutorial.
+
+To keep it simple, yet illustrative, we're going to simulate the values in a function _read_cb()_
+Variable _sensor_state_ represents presense sensor reading, _switch_state_ represents light state. To simulate a daily based used, a day would be a cycle of 15 readings, user will be present on last 5 readings of each "day". When she leaves she remembers to turn lights off... most of the time.
+This is simulated by _off_count_ . When she forgets lights on and leaves, machine learning should suggest
+to turn lights off.
+
+After states are "fetch", they're set on sml variables (input and output).
+
+    static bool
+    read_cb(Sml *sml, void *data)
+    {
+        Sml_Variables_List *inputs, *outputs;
+        Sml_Variable *sensor, *light;
+    
+        static int sensor_state = 0;
+        static int switch_state = 0;
+        static int off_count = 0;
+        static unsigned int count = 0;
+    
+        // user is present after 10 reads
+        if (count == 10) {
+            sensor_state = 1;
+            switch_state = 1;
+            count++;
+        }
+    
+        // and stay there for 5 more reads
+        else if (count == 15) {
+            off_count++;
+            sensor_state = 0;
+            // most of times she remembers to swith off lights when she leaves
+            if (off_count % 4 > 0)
+                switch_state = 0;
+            count = 0;
+        }
+    
+        // ... forever on this cycle
+        else {
+            count++;
+        }
+    
+        inputs = sml_get_input_list(sml);
+        light = sml_variables_list_index(sml, inputs, 0);
+        sml_variable_set_value(sml, light, switch_state);
+    
+        outputs = sml_get_output_list(sml);
+        sensor = sml_variables_list_index(sml, outputs, 0);
+        sml_variable_set_value(sml, sensor, sensor_state);
+    
+        return true;
+    }
+
 ## Register change callback
+
+
 
 ## Call process()
 
+Everything is set up, it's time to trigger the processing.
+It will be done in a simple loop, making 100 _process()_ calls, but more elaborated ways to call process() can be implemented, using [mainloops]().
+
+    for (int i = 0; i < 100; i++)
+    {
+        sml_process(sml);
+    }
+
 ## Final code
+
+After all these steps, code should looks like this:
+
+
+
+## Output
 
 # Fine tuning
 
