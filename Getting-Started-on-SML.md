@@ -231,13 +231,13 @@ In this example we'll just print a message informing the light state should be c
         light = sml_variables_list_index(sml, changed, 0);
         prediction = sml_variable_get_value(sml, light);
     
-        /* When SML can't predict a value, it'll be set to NaN */
+        // When SML can't predict a value, it'll be set to NaN
         if (isnan(prediction)) {
             printf("Sorry, can't predict light state.\n");
             return;
         }
     
-        /* prediction is equal to current state */
+        // prediction is equal to current state
         if ((prediction > 0.5) == switch_state) {
             return;
         }
@@ -327,13 +327,13 @@ After all these steps, code should look like this:
         light = sml_variables_list_index(sml, changed, 0);
         prediction = sml_variable_get_value(sml, light);
     
-        /* When SML can't predict a value, it'll be set to NaN */
+        // When SML can't predict a value, it'll be set to NaN
         if (isnan(prediction)) {
             printf("Sorry, can't predict light state.\n");
             return;
         }
     
-        /* prediction is equal to current state */
+        // prediction is equal to current state
         if ((prediction > 0.5) == switch_state) {
             return;
         }
