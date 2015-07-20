@@ -15,6 +15,7 @@ See [[Getting Started on SML]] for a tutorial.
 # Introduction to Soletta Machine Learning
 
 First of all we need to understand the concept of inputs and outputs used in SML.
+
 Inputs are all variables that provides information about the current state of the environment being monitored, such as sensors attached to IoT devices. It may be a light sensor, a device that monitors the Bluetooth activity or even a simple switch. Outputs are devices that are operated by users and that are expected to be controlled.
 
 SML works by learning how the current inputs values affect user changes in outputs. Using this knowledge, SML can read current input values to create a scenario, predict expected outputs values and control an output device. This way, devices will be adapted to users need, without expecting him to set a configuration or even knowing his own behavior.
