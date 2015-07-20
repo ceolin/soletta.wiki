@@ -144,7 +144,11 @@ So in this function the values of presence sensor and light must to be fetched. 
 But it's out of scope for this tutorial.
 
 To keep it simple, yet illustrative, we're going to simulate the values in a function _read_cb()_
-Variable _sensor_state_ represents presense sensor reading, _switch_state_ represents light state. To simulate a daily based used, a day would be a cycle of 15 readings, user will be present on last 5 readings of each "day". When she leaves she remembers to turn lights off... most of the time.
+Variable _sensor_state_ represents presense sensor reading, _switch_state_ represents light state. This variable will be global since its going to be used by the callback of state changes (you could use a struct with this variable and pass them to callbacks).
+
+    static int switch_state = 0;
+
+To simulate a daily based used, a day would be a cycle of 15 readings, user will be present on last 5 readings of each "day". When she leaves she remembers to turn lights off... most of the time.
 This is simulated by _off_count_ . When she forgets lights on and leaves, machine learning should suggest
 to turn lights off.
 
@@ -157,12 +161,12 @@ After states are "fetch", they're set on sml variables (input and output).
         Sml_Variable *sensor, *light;
     
         static int sensor_state = 0;
-        static int switch_state = 0;
         static int off_count = 0;
         static unsigned int count = 0;
     
         // user is present after 10 reads
         if (count == 10) {
+            printf("User got in the room.\n");
             sensor_state = 1;
             switch_state = 1;
             count++;
@@ -170,11 +174,14 @@ After states are "fetch", they're set on sml variables (input and output).
     
         // and stay there for 5 more reads
         else if (count == 15) {
+            printf("User left the room.\n");
             off_count++;
             sensor_state = 0;
             // most of times she remembers to swith off lights when she leaves
-            if (off_count % 4 > 0)
+            if (off_count % 4 == 0) {
                 switch_state = 0;
+                printf("Oops! User forgot to turn lights off.\n");
+            }
             count = 0;
         }
     
@@ -184,19 +191,63 @@ After states are "fetch", they're set on sml variables (input and output).
         }
     
         inputs = sml_get_input_list(sml);
-        light = sml_variables_list_index(sml, inputs, 0);
-        sml_variable_set_value(sml, light, switch_state);
+        sensor = sml_variables_list_index(sml, inputs, 0);
+        sml_variable_set_value(sml, sensor, sensor_state);
     
         outputs = sml_get_output_list(sml);
-        sensor = sml_variables_list_index(sml, outputs, 0);
-        sml_variable_set_value(sml, sensor, sensor_state);
+        light = sml_variables_list_index(sml, outputs, 0);
+        sml_variable_set_value(sml, light, switch_state);
     
         return true;
     }
 
 ## Register change callback
 
+To fetch predicted output values, it's required to set a callback function using _sml_set_change_state_callback()_
 
+This callback will be called when SML makes a prediction for at least one output variable.
+
+So in _main()_ function:
+
+    sml_set_change_state_callback(sml, change_state_cb, NULL);
+
+When SML fails to predict the value of an output variable, it sets this value as [NaN (not a number)](https://en.wikipedia.org/wiki/NaN). To handle that, we should use math library.
+
+    #include <math.h>
+
+Change state callback only will be called on output value changes. But most of the time, this prediction
+should matches current state of output variable. On this case no action must to be taken. Also, sometimes SML doesn't have enough information to make a prediction, setting output variable value to _NaN_.
+
+So in change state callback we're going to check first if it was able to predict a value, then check if we need to act, in case prediction and current light state diverges.
+
+In this example we'll just print a message informing the light state should be changed.
+
+    static void
+    change_state_cb(Sml *sml, Sml_Variables_List *changed, void *data)
+    {
+        Sml_Variable *light;
+        double prediction;
+    
+        light = sml_variables_list_index(sml, changed, 0);
+        prediction = sml_variable_get_value(sml, light);
+    
+        /* When SML can't predict a value, it'll be set to NaN */
+        if (isnan(prediction)) {
+            printf("Sorry, can't predict light state.\n");
+            return;
+        }
+    
+        /* prediction is equal to current state */
+        if ((prediction > 0.5) == switch_state) {
+            return;
+        }
+    
+        if (prediction > 0.5) {
+            printf("Light should be turned ON.\n");
+        } else {
+            printf("Light should be turned OFF.\n");
+        }
+    }
 
 ## Call process()
 
@@ -210,10 +261,121 @@ It will be done in a simple loop, making 100 _process()_ calls, but more elabora
 
 ## Final code
 
-After all these steps, code should looks like this:
+After all these steps, code should look like this:
 
-
-
+    #include <math.h>
+    #include <sml.h>
+    #include <sml_fuzzy.h>
+    #include <stdio.h>
+    
+    
+    static int switch_state = 0;
+    
+    static bool
+    read_cb(Sml *sml, void *data)
+    {
+        Sml_Variables_List *inputs, *outputs;
+        Sml_Variable *sensor, *light;
+    
+        static int sensor_state = 0;
+        static int off_count = 0;
+        static unsigned int count = 0;
+    
+        // user is present after 10 reads
+        if (count == 10) {
+            printf("User got in the room.\n");
+            sensor_state = 1;
+            switch_state = 1;
+            count++;
+        }
+    
+        // and stay there for 5 more reads
+        else if (count == 15) {
+            printf("User left the room.\n");
+            off_count++;
+            sensor_state = 0;
+            // most of times she remembers to swith off lights when she leaves
+            if (off_count % 4 == 0) {
+                switch_state = 0;
+                printf("Oops! User forgot to turn lights off.\n");
+            }
+            count = 0;
+        }
+    
+        // ... forever on this cycle
+        else {
+            count++;
+        }
+    
+        inputs = sml_get_input_list(sml);
+        sensor = sml_variables_list_index(sml, inputs, 0);
+        sml_variable_set_value(sml, sensor, sensor_state);
+    
+        outputs = sml_get_output_list(sml);
+        light = sml_variables_list_index(sml, outputs, 0);
+        sml_variable_set_value(sml, light, switch_state);
+    
+        return true;
+    }
+    
+    static void
+    change_state_cb(Sml *sml, Sml_Variables_List *changed, void *data)
+    {
+        Sml_Variable *light;
+        double prediction;
+    
+        light = sml_variables_list_index(sml, changed, 0);
+        prediction = sml_variable_get_value(sml, light);
+    
+        /* When SML can't predict a value, it'll be set to NaN */
+        if (isnan(prediction)) {
+            printf("Sorry, can't predict light state.\n");
+            return;
+        }
+    
+        /* prediction is equal to current state */
+        if ((prediction > 0.5) == switch_state) {
+            return;
+        }
+    
+        if (prediction > 0.5) {
+            printf("Light should be turned ON.\n");
+        } else {
+            printf("Light should be turned OFF.\n");
+        }
+    }
+    
+    int
+    main(int argc, char *argv[])
+    {
+        Sml *sml;
+        Sml_Variable *sensor, *light;
+    
+        sml = sml_fuzzy_new();
+    
+        sensor = sml_new_input(sml, "PresenceSensor");
+        sml_variable_set_range(sml, sensor, 0, 1);
+        sml_fuzzy_variable_add_term_ramp(sml, sensor, "Off", 0, 0.6, 1);
+        sml_fuzzy_variable_add_term_ramp(sml, sensor, "On", 0.4, 1.0, 1);
+    
+        light = sml_new_output(sml, "Light");
+        sml_variable_set_range(sml, light, 0, 1);
+        sml_fuzzy_variable_add_term_ramp(sml, light, "Off", 0, 0.6, 1);
+        sml_fuzzy_variable_add_term_ramp(sml, light, "On", 0.4, 1.0, 1);
+    
+        sml_set_read_callback(sml, read_cb, NULL);
+        sml_set_change_state_callback(sml, change_state_cb, NULL);
+    
+        for (int i = 0; i < 150; i++)
+        {
+            sml_process(sml);
+        }
+    
+        sml_free(sml);
+    
+        return 0;
+    }
+    
 ## Output
 
 # Fine tuning
