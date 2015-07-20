@@ -378,6 +378,26 @@ After all these steps, code should look like this:
     
 ## Output
 
+Running this sample, some messages will be written on terminal.
+
+    User got in the room.
+
+and
+
+    User left the room.
+
+just display the simulation state.
+
+Message:
+
+    Oops! User forgot to turn lights off.
+
+Indicates user failed to act. Since the program was trained to learn to keep lights off when user isn't in the room (indicated by presence sensor), the following message is expected to be displayed:
+
+    Light should be turned OFF.
+
+In a real product it could be used to turn lights off, send user a message or any other desired behavior.
+
 # Fine tuning
 
 SML supports a lot of customization, even some options specific for each engine.
