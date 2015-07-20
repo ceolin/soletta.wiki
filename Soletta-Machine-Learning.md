@@ -26,29 +26,32 @@ SML Neural Network engine keep record of input and output values, and use them t
 
 As users behavior changes, the neural network is retrained periodically.
 
-### Pros:
+## Fuzzy Logic
+Fuzzy Logic Engine uses a Fuzzy Logic model to represent inputs and outputs. In each iteration, the engine will create fuzzy rules to represent the current state and keep them to predict future states. When inputs are read and they fit any previous record rule, the engine will use fuzzy math to compute the expected outputs values.
+
+To keep SML always updated with users needs, Fuzzy engine assigns higher weights to frequent rules and non recurring rules tend to be forgotten.
+
+## Engines Comparison
+### Neural Network
+#### Pros:
 * Better when interpolation is needed
 * Low memory consumption
 * Prediction is faster
 * For neural network previously trained and where there is no need for retraining, memory consumption is even lower.
 * Always provide a prediction, even if the state is completely new
 
-### Cons:
+#### Cons:
 * Training takes longer and training time is unpredictable
 * It does not work while not collect enough data
 * Tends to forget old events
 
-## Fuzzy Logic
-Fuzzy Logic Engine uses a Fuzzy Logic model to represent inputs and outputs. In each iteration, the engine will create fuzzy rules to represent the current state and keep them to predict future states. When inputs are read and they fit any previous record rule, the engine will use fuzzy math to compute the expected outputs values.
-
-To keep SML always updated with users needs, Fuzzy engine assigns higher weights to frequent rules and non recurring rules tend to be forgotten.
-
-### Pros:
+### Fuzzy Logic
+#### Pros:
 * Better results when using id fields as inputs or outputs
 * Training is faster
 * Start to provide prediction just after first read
 
-### Cons:
+#### Cons:
 * Higher memory consumption
 * Tends to forget non recurring events
 * only it provides prediction when the state is similar to state already previously read. This is only a problem when there is a need for prediction in all iterations.
