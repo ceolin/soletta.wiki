@@ -7,10 +7,28 @@ Initially supporting neural networks and fuzzy logic learning, using well establ
 See [[Getting Started on SML]] for a tutorial.
 
 # Introduction to Machine Learning
+Machine learning is a subfield of Artificial Inteligence that aims in creating computer software that take actions without being strictly programmed to do them. To achieve this, the software needs to be trained using example data, so predictions can be made and decisions can be taken.
 
 ## Neural Networks
 
+Neural Networks is a short name for Artificial Neural Networks, statistical learning models inspired by biological neural networks. Neural Network models are composed by interconnected simple units, called neurons, with a small local memory.
+
+Each neuron process only their local inputs and data, and the combination of several neurons can be used to represent complex functions to produce outputs from input data.
+
+Training a neural network is the process of adjust the neuron's local data in order to have the expected outputs to example inputs.
+
+To learn mode about artificial neural networks:
+* http://www.faqs.org/faqs/ai-faq/neural-nets/
+* https://en.wikipedia.org/wiki/Artificial_neural_network
+
 ## Fuzzy Logic
+Fuzzy logic is a form of mathematical logic opposed to boolean logic. Instead of having only two possible values (True or False), a fuzzy variable can have any intermediate value between True and False, from completely True to completely False. This way, we can represent a partially true value.
+
+SML Fuzzy Engine uses an algorithm based in Fuzzy logic to divide each input and output variable in overlapped terms, look for recurring patterns in inputs and predict output values.
+
+
+To learn mode about fuzzy logic:
+* https://en.wikipedia.org/wiki/Fuzzy_logic
 
 # Introduction to Soletta Machine Learning
 
