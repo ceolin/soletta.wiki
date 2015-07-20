@@ -252,7 +252,7 @@ In this example we'll just print a message informing the light state should be c
 ## Call process()
 
 Everything is set up, it's time to trigger the processing.
-It will be done in a simple loop, making 100 _process()_ calls, but more elaborated ways to call process() can be implemented, using [mainloops]().
+It will be done in a simple loop, making 150 _sml_process()_ calls, but more elaborated ways to call process() can be implemented, using [mainloops]().
 
     for (int i = 0; i < 100; i++)
     {
