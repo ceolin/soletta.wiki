@@ -24,8 +24,13 @@ To learn mode about artificial neural networks:
 ## Fuzzy Logic
 Fuzzy logic is a form of mathematical logic opposed to boolean logic. Instead of having only two possible values (True or False), a fuzzy variable can have any intermediate value between True and False, from completely True to completely False. This way, we can represent a partially true value.
 
-SML Fuzzy Engine uses an algorithm based in Fuzzy logic to divide each input and output variable in overlapped terms, look for recurring patterns in inputs and predict output values.
+In a simple example, we have a fruit and we want to have a variable to show if the fruit is ok to be eaten. Instead of having a boolean variable, with Yes/No options we could represent each possible state (called in fuzzy logic, terms) of the fruit.
 
+A fruit can be unripe, ripe or rotten. But the transitions between each state is not discrete. There is a small overlap in each transition, a state where the fruit is ok to be eaten, but not completely ripe. Or it is ripe, but it the beginning of the rotten process.
+
+Fuzzy logic uses the concept of membership value of each term to represent each state. An unripe fruit would be 100% unripe, 0% ripe and 0% rotten. As time goes by, the unripe membership starts to decrease, so we would have something like 20% unripe, 80% ripe and 0% rotten. Then the fruit will move to a completely ripe state, where unripe is 0%, ripe is 100% and rotten is 0%. Then the rotten process would begun in, for example, 0% unripe, 30% ripe and 70% rotten. Finally we would have a 0% unripe, 0% ripe, 100% rotten state.
+
+As shown, fuzzy logic is a good tool to represent transitions between states, so SML Fuzzy Engine uses an algorithm based in Fuzzy logic to divide each input and output variable in overlapped terms, looking for recurring patterns in inputs to predict output values.
 
 To learn mode about fuzzy logic:
 * https://en.wikipedia.org/wiki/Fuzzy_logic
