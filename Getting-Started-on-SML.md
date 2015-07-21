@@ -124,12 +124,12 @@ We don't need to explicitly delete this variables or terms later, since it'll be
 
     sensor = sml_new_input(sml, "PresenceSensor");
     sml_variable_set_range(sml, sensor, 0, 1);
-    sml_fuzzy_variable_add_term_ramp(sml, sensor, "Off", 0, 0.6, 1);
+    sml_fuzzy_variable_add_term_ramp(sml, sensor, "Off", 0.6, 0, 1);
     sml_fuzzy_variable_add_term_ramp(sml, sensor, "On", 0.4, 1.0, 1);
     
     light = sml_new_output(sml, "Light");
     sml_variable_set_range(sml, light, 0, 1);
-    sml_fuzzy_variable_add_term_ramp(sml, light, "Off", 0, 0.6, 1);
+    sml_fuzzy_variable_add_term_ramp(sml, light, "Off", 0.6, 0, 1);
     sml_fuzzy_variable_add_term_ramp(sml, light, "On", 0.4, 1.0, 1);
 
 ## Register read callback
@@ -355,12 +355,12 @@ After all these steps, code should look like this:
     
         sensor = sml_new_input(sml, "PresenceSensor");
         sml_variable_set_range(sml, sensor, 0, 1);
-        sml_fuzzy_variable_add_term_ramp(sml, sensor, "Off", 0, 0.6, 1);
+        sml_fuzzy_variable_add_term_ramp(sml, sensor, "Off", 0.6, 0, 1);
         sml_fuzzy_variable_add_term_ramp(sml, sensor, "On", 0.4, 1.0, 1);
     
         light = sml_new_output(sml, "Light");
         sml_variable_set_range(sml, light, 0, 1);
-        sml_fuzzy_variable_add_term_ramp(sml, light, "Off", 0, 0.6, 1);
+        sml_fuzzy_variable_add_term_ramp(sml, light, "Off", 0.6, 0, 1);
         sml_fuzzy_variable_add_term_ramp(sml, light, "On", 0.4, 1.0, 1);
     
         sml_set_read_callback(sml, read_cb, NULL);
@@ -397,6 +397,10 @@ Indicates user failed to act. Since the program was trained to learn to keep lig
     Light should be turned OFF.
 
 In a real product it could be used to turn lights off, send user a message or any other desired behavior.
+
+At the first times you try to retrieve SML may return _NaN_ as result while it doesn't have enough information about current scenario. In this example, you may see a message indicating such situation in the beginning of the simulation:
+
+    Sorry, can't predict light state.
 
 # Fine tuning
 
