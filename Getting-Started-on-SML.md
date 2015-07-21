@@ -179,8 +179,9 @@ After states are "fetch", they're set on sml variables (input and output).
             sensor_state = 0;
             // most of times she remembers to swith off lights when she leaves
             if (off_count % 4 == 0) {
-                switch_state = 0;
                 printf("Oops! User forgot to turn lights off.\n");
+            } else {
+                switch_state = 0;
             }
             count = 0;
         }
@@ -254,7 +255,7 @@ In this example we'll just print a message informing the light state should be c
 Everything is set up, it's time to trigger the processing.
 It will be done in a simple loop, making 150 _sml_process()_ calls, but more elaborated ways to call process() can be implemented, using [mainloops]().
 
-    for (int i = 0; i < 100; i++)
+    for (int i = 0; i < 150; i++)
     {
         sml_process(sml);
     }
@@ -296,8 +297,9 @@ After all these steps, code should look like this:
             sensor_state = 0;
             // most of times she remembers to swith off lights when she leaves
             if (off_count % 4 == 0) {
-                switch_state = 0;
                 printf("Oops! User forgot to turn lights off.\n");
+            } else {
+                switch_state = 0;
             }
             count = 0;
         }
