@@ -118,7 +118,7 @@ And add them to our example, after the sml instance creation and before its dele
 
 Terms are a way to split the values in the range in meaningful parts. Fuzzy supports some functions to describe them, as ramps, triangles and others. Since they're binary variables, using two ramps, one starting on 0 and other ending on 1, with a small overlap between them, seems good enough. This way, it will try to predict the output for any possible value being more certain about it on extremities.
 
-To learn more about terms, see [[https://github.com/solettaproject/soletta/wiki/Soletta-Machine-Learning#terms]].
+To learn more about terms, see [[https://github.com/solettaproject/soletta/wiki/Soletta-Machine-Learning#fuzzy-terms]].
 
 We don't need to explicitly delete this variables or terms later, since it'll be done when sml_free() is called.
 
