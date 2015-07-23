@@ -56,7 +56,7 @@ To keep SML always updated with users needs, Fuzzy engine assigns higher weights
 
 ### Fuzzy Terms
 In Fuzzy Logic Engine, fuzzy terms are created using mathematical functions. The membership of a fuzzy value to a term is defined by the function applied to that value.
-We support 5 types of terms
+Fuzzy Logic Engine supports 5 different terms:
 * Ramp
 * Triangle
 * Rectangle
