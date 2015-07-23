@@ -54,6 +54,15 @@ Fuzzy Logic Engine uses a Fuzzy Logic model to represent inputs and outputs. In 
 
 To keep SML always updated with users needs, Fuzzy engine assigns higher weights to frequent rules and non recurring rules tend to be forgotten.
 
+### Fuzzy Terms
+In Fuzzy Logic Engine, fuzzy terms are created using mathematical functions. The membership of a fuzzy value to a term is defined by the function applied to that value.
+We support 5 types of terms
+* Ramp
+* Triangle
+* Rectangle
+* Cosine
+* Gaussian
+
 ## Engines Comparison
 ### Neural Network
 #### Pros:
