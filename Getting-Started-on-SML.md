@@ -77,6 +77,7 @@ the chosen engine. sml_ann.h would be included if neural network would be used.
 Also, create the main() function. For now, just create a sml instance and delete it later.
 This instance will be used to add variables, receive values, and process this data making it possible to predict output.
 
+```C
     #include <sml.h>
     #include <sml_fuzzy.h>
     #include <stdio.h>
@@ -93,6 +94,7 @@ This instance will be used to add variables, receive values, and process this da
 
         return 0;
     }
+```
 
 So after compiling it:
 
@@ -112,7 +114,9 @@ In this scenario, there are only two variables:
 
 So let's declare these variables:
 
+```C
     Sml_Variable *sensor, *light;
+```
 
 And add them to our example, after the sml instance creation and before its deletion - where was marked with _TODO_. The range (from 0 to 1), and terms must to be defined.
 
@@ -122,6 +126,7 @@ To learn more about terms, see [[https://github.com/solettaproject/soletta/wiki/
 
 We don't need to explicitly delete this variables or terms later, since it'll be done when sml_free() is called.
 
+```C
     sensor = sml_new_input(sml, "PresenceSensor");
     sml_variable_set_range(sml, sensor, 0, 1);
     sml_fuzzy_variable_add_term_ramp(sml, sensor, "Off", 0.6, 0, 1);
@@ -131,12 +136,15 @@ We don't need to explicitly delete this variables or terms later, since it'll be
     sml_variable_set_range(sml, light, 0, 1);
     sml_fuzzy_variable_add_term_ramp(sml, light, "Off", 0.6, 0, 1);
     sml_fuzzy_variable_add_term_ramp(sml, light, "On", 0.4, 1.0, 1);
+```
 
 ## Register read callback
 
 It's required to set a read callback. This function will be called at each processing cycle to update variables values. Inside _main()_, after creating sml instance.
 
+```C
     sml_set_read_callback(sml, read_cb, NULL);
+```
 
 Third argument is a pointer for any data that may be needed by this function.
 
@@ -146,7 +154,9 @@ But it's out of scope for this tutorial.
 To keep it simple, yet illustrative, we're going to simulate the values in a function _read_cb()_
 Variable _sensor_state_ represents presense sensor reading, _switch_state_ represents light state. This variable will be global since its going to be used by the callback of state changes (you could use a struct with this variable and pass them to callbacks).
 
+```C
     static int switch_state = 0;
+```
 
 To simulate a daily based used, a day would be a cycle of 15 readings, user will be present on last 5 readings of each "day". When she leaves she remembers to turn lights off... most of the time.
 This is simulated by _off_count_ . When she forgets lights on and leaves, machine learning should suggest
@@ -154,6 +164,7 @@ to turn lights off.
 
 After states are "fetch", they're set on sml variables (input and output).
 
+```C
     static bool
     read_cb(Sml *sml, void *data)
     {
@@ -201,6 +212,7 @@ After states are "fetch", they're set on sml variables (input and output).
     
         return true;
     }
+```
 
 ## Register change callback
 
@@ -210,11 +222,15 @@ This callback will be called when SML makes a prediction for at least one output
 
 So in _main()_ function:
 
+```C
     sml_set_change_state_callback(sml, change_state_cb, NULL);
+```
 
 When SML fails to predict the value of an output variable, it sets this value as [NaN (not a number)](https://en.wikipedia.org/wiki/NaN). To handle that, we should use math library.
 
+```C
     #include <math.h>
+```
 
 Change state callback only will be called on output value changes. But most of the time, this prediction
 should matches current state of output variable. On this case no action must to be taken. Also, sometimes SML doesn't have enough information to make a prediction, setting output variable value to _NaN_.
@@ -223,6 +239,7 @@ So in change state callback we're going to check first if it was able to predict
 
 In this example we'll just print a message informing the light state should be changed.
 
+```C
     static void
     change_state_cb(Sml *sml, Sml_Variables_List *changed, void *data)
     {
@@ -249,21 +266,25 @@ In this example we'll just print a message informing the light state should be c
             printf("Light should be turned OFF.\n");
         }
     }
+```
 
 ## Call process()
 
 Everything is set up, it's time to trigger the processing.
 It will be done in a simple loop, making 150 _sml_process()_ calls, but more elaborated ways to call process() can be implemented, using [mainloops]().
 
+```C
     for (int i = 0; i < 150; i++)
     {
         sml_process(sml);
     }
+```
 
 ## Final code
 
 After all these steps, code should look like this:
 
+```C
     #include <math.h>
     #include <sml.h>
     #include <sml_fuzzy.h>
@@ -377,6 +398,7 @@ After all these steps, code should look like this:
     
         return 0;
     }
+```
     
 ## Output
 
