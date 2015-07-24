@@ -424,8 +424,5 @@ There is a directory inside soletta-machine-learning repository with a few code 
     $ cd machine-learning/examples/
 
 List:
- * [Simple input/output](https://github.com/solettaproject/soletta-machine-learning/blob/master/examples/example_in_out.c)
- * [Simple neural network](https://github.com/solettaproject/soletta-machine-learning/blob/master/examples/example_ann.c)
- * [Light dimmer](https://github.com/solettaproject/soletta-machine-learning/blob/master/examples/example_simple_dimmer.c)
  * [Air conditioner](https://github.com/solettaproject/soletta-machine-learning/blob/master/examples/example_air_conditioner.c)
  * [Foosball score](https://github.com/solettaproject/soletta-machine-learning/blob/master/examples/foosball_example.c)
