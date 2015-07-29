@@ -18,7 +18,7 @@ Start by cloning Soletta Machine Learning [git](https://git-scm.com/) repository
 
     $ git clone git@github.com:solettaproject/soletta-machine-learning.git
 
-Install the dependencies: fuzzylite, fann and soletta
+Install the dependencies: fuzzylite-5.0, fann-2.2.0 and soletta
 
 fuzzylite is fuzzy logic control library written in C++:
  * Web site: http://www.fuzzylite.com/
