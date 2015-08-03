@@ -63,7 +63,7 @@ Fuzzy Logic Engine supports 5 different terms:
 * Cosine
 * Gaussian
 
-More information about each term in the [online API](http://solettaproject.github.io/docs/sml-api/)
+More information about each term in the [online API](http://solettaproject.github.io/docs/sml/)
 
 ## Engines Comparison
 ### Neural Network
