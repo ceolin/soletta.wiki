@@ -377,14 +377,12 @@ After all these steps, code should look like this:
     
         sensor = sml_new_input(sml, "PresenceSensor");
         sml_variable_set_range(sml, sensor, 0, 1);
-        sml_fuzzy_variable_add_term_ramp(sml, sensor, "Off", 0.6, 0, 1);
-        sml_fuzzy_variable_add_term_ramp(sml, sensor, "On", 0.4, 1.0, 1);
+        sml_fuzzy_variable_set_default_term_width(sml, sensor, 0.5);
     
         light = sml_new_output(sml, "Light");
         sml_variable_set_range(sml, light, 0, 1);
-        sml_fuzzy_variable_add_term_ramp(sml, light, "Off", 0.6, 0, 1);
-        sml_fuzzy_variable_add_term_ramp(sml, light, "On", 0.4, 1.0, 1);
-    
+        sml_fuzzy_variable_set_default_term_width(sml, light, 0.5);
+
         sml_set_read_callback(sml, read_cb, NULL);
         sml_set_change_state_callback(sml, change_state_cb, NULL);
     
