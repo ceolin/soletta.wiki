@@ -120,7 +120,8 @@ So let's declare these variables:
 
 And add them to our example, after the sml instance creation and before its deletion - where was marked with _TODO_. The range (from 0 to 1), and terms must to be defined.
 
-Terms are a way to split the values in the range in meaningful parts. Fuzzy supports some functions to describe them, as ramps, triangles and others. Since they're binary variables, using two ramps, one starting on 0 and other ending on 1, with a small overlap between them, seems good enough. This way, it will try to predict the output for any possible value being more certain about it on extremities.
+Terms are a way to split the values in the range in meaningful parts. Fuzzy supports some functions to describe them, as ramps, triangles and others. Although we have the possibility to define each term to describe your problem, for this example we will let the fuzzy engine do this for us.
+To improve the quality of the automatically created terms, we need to give fuzzy engine some hints about the variable being used. As both variables are boolean values, lets set the default term width to 0.5 and the range from 0 to 1. So we will have 2 terms, one for on and another for off.
 
 To learn more about terms, see [[https://github.com/solettaproject/soletta/wiki/Soletta-Machine-Learning#fuzzy-terms]].
 
@@ -129,13 +130,11 @@ We don't need to explicitly delete this variables or terms later, since it'll be
 ```C
     sensor = sml_new_input(sml, "PresenceSensor");
     sml_variable_set_range(sml, sensor, 0, 1);
-    sml_fuzzy_variable_add_term_ramp(sml, sensor, "Off", 0.6, 0, 1);
-    sml_fuzzy_variable_add_term_ramp(sml, sensor, "On", 0.4, 1.0, 1);
-    
+    sml_fuzzy_variable_set_default_term_width(sml, sensor, 0.5);
+
     light = sml_new_output(sml, "Light");
     sml_variable_set_range(sml, light, 0, 1);
-    sml_fuzzy_variable_add_term_ramp(sml, light, "Off", 0.6, 0, 1);
-    sml_fuzzy_variable_add_term_ramp(sml, light, "On", 0.4, 1.0, 1);
+    sml_fuzzy_variable_set_default_term_width(sml, light, 0.5);
 ```
 
 ## Register read callback
