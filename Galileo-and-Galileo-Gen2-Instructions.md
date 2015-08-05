@@ -6,7 +6,7 @@
        (http://download.intel.com/support/processors/quark/sb/quark_bsp_buildandswuserguide_329687_006.pdf)
      * You will also need Python 3 installed in the host computer (and some additional Python packages)
        <TODO add list of additional packages here>
-   * **Soletta Custom Image** (to be provided soon):
+   * **Soletta Custom Image** (see [meta-soletta](https://github.com/solettaproject/meta-soletta)):
      * The advantage is that Soletta will be already installed in the image accompanying the SDK.
        So this instructions are only needed if you want to override the installation
        (which is good when developing Soletta itself).
