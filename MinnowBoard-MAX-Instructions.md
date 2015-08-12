@@ -2,8 +2,7 @@
 
  * Familiarity with yocto (point to a doc/tutorial here)
  * This guide uses ~/yocto as the path to poky and other layers. If you put them anywhere else, adjust the instructions accordingly
- * Create a directory to place yocto subdirs, e.g. mkdir ~/yocto
- * cd ~/yocto
+ * Create a directory to place yocto subdirs, e.g. mkdir ~/yocto && cd ~/yocto
  * Get poky (Yocto's reference distro): git clone git://git.yoctoproject.org/poky
  * Get the [Soletta layer](github.com/solettaproject/meta-soletta): git clone git://github.com/solettaproject/meta-soletta.git
  * Get Openembedded layer: git clone git://git.openembedded.org/meta-openembedded
@@ -46,5 +45,12 @@
 
     bitbake soletta-image
 
-If you want to put it on a sd card or pendrive you should go to the topic "Create bootable USB/SDCard".
-bitbake 
+##Create bootable USB/SDCard:
+
+With root permissions, run:
+
+    ~/yocto/poky/scripts/contrib/mkefidisk.sh /dev/<target_device> ~/yocto/poky/build/tmp/deploy/images/intel-corei7-64/core-image-minimal-intel-corei7-64.hddimg /dev/<device_on_target>
+
+ * **target_device** - the device name used by your host/build system. Usualy /dev/sd[b-d] for USB stick and /dev/mmcblk0 for SD card.
+
+ * **device_on_target** - it's the device the target will see. Usually /dev/sda for USB stick and /dev/mmcblk0 for SD card.
