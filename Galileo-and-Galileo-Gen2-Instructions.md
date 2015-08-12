@@ -36,8 +36,8 @@ To access the configuration menu:
 Because of the environment changes made by SDK, this may fail. If so, open a new terminal and make just this
 step on it.
 
-Go to **Flow Based Programming (FBP)** --> **Node Types**  
-If **Node type: udev** is present, deselect it.
+Go to **Core library** --> **Target platform**  
+If **linux-micro** is selected, select **dummy** instead.
 
 ### If the Official SDK is used
 Go to **Core Library** --> **Mainloop** and select **Posix** (if not 'Posix' already.
