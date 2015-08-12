@@ -7,3 +7,4 @@
 
 # Hardware
 * [[Galileo and Galileo Gen2 Instructions]]
+* [[MinnowBoard MAX Instructions]]
