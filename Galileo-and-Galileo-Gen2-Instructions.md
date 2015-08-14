@@ -75,7 +75,7 @@ Then:
 ```
 And Soletta should be successfully installed!
 
-**Important**: If you are using the official SDK and didn't booted from a SD card image, the installation won't persist if you turn off/reboot your board.
+**Important**: If you are using the official SDK and didn't boot from a SD card image, the installation won't persist if you turn off/reboot your board.
 
 # Running 'simple.fbp' sample
 
