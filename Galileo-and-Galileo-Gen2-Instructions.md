@@ -39,10 +39,6 @@ step on it.
 Go to **Core library** --> **Target platform**  
 If **linux-micro** is selected, select **dummy** instead.
 
-### If the Official SDK is used
- * Go to **Core Library** --> **Mainloop** and select **Posix** (if not 'Posix' already.
- * Go to **Flow Based Programming (FBP)** --> and deselect **Resolver conffile**
-
 ### Optional: Remove unnecessary *Pin Multiplexers*
  * Go to **Core Library** --> **Pin Multiplexer** and leave only your board selected.
 
