@@ -2,10 +2,14 @@
 
  * Familiarity with yocto (point to a doc/tutorial here) + bitbake requirements (e.g. python2)
  * This guide uses ~/yocto as the path to poky and other layers. If you put them anywhere else, adjust the instructions accordingly
- * Create a directory to place yocto subdirs, e.g. mkdir ~/yocto && cd ~/yocto
- * Get poky (Yocto's reference distro): git clone git://git.yoctoproject.org/poky
- * Get the [Soletta layer](github.com/solettaproject/meta-soletta): git clone git://github.com/solettaproject/meta-soletta.git
- * Get Openembedded layer: git clone git://git.openembedded.org/meta-openembedded
+ * Create a directory to place yocto subdirs, e.g.:
+    `mkdir ~/yocto && cd ~/yocto`
+
+ * Get poky (Yocto's reference distro): `git clone git://git.yoctoproject.org/poky`
+
+ * Get the [Soletta layer](github.com/solettaproject/meta-soletta): `git clone git://github.com/solettaproject/meta-soletta.git`
+
+ * Get Openembedded layer: `git clone git://git.openembedded.org/meta-openembedded`
 
 #Compiling Soletta
  
@@ -17,7 +21,7 @@
 ##Add the layers to bblayers:
 
     cd ~/yocto/poky/build
-    echo 'BBLAYERS += "~/yocto/meta-oe"' >> conf/bblayers.conf
+    echo 'BBLAYERS += "~/yocto/meta-openembedded"' >> conf/bblayers.conf
     echo 'BBLAYERS += "~/yocto/meta-soletta"' >> conf/bblayers.conf
 
 ##For building without x11:
