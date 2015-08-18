@@ -9,7 +9,9 @@
 
  * Get the [Soletta layer](github.com/solettaproject/meta-soletta): `git clone git://github.com/solettaproject/meta-soletta.git`
 
- * Get Openembedded layer: `git clone git://git.openembedded.org/meta-openembedded`
+ * Get the OpenEmbedded layer: `git clone git://git.openembedded.org/meta-openembedded`
+
+ * Get Intel layer: `git clone git://git.yoctoproject.org/meta-intel`
 
 #Compiling Soletta
  
@@ -21,8 +23,13 @@
 ##Add the layers to bblayers:
 
     cd ~/yocto/poky/build
-    echo 'BBLAYERS += "~/yocto/meta-openembedded"' >> conf/bblayers.conf
+    echo 'BBLAYERS += "~/yocto/meta-openembedded/meta-oe"' >> conf/bblayers.conf
+    echo 'BBLAYERS += "~/yocto/meta-intel"' >> conf/bblayers.conf
     echo 'BBLAYERS += "~/yocto/meta-soletta"' >> conf/bblayers.conf
+
+##Set the specific machine to target the build with. In the case of MinnowBoard MAX, do:
+
+    echo 'MACHINE = "intel-corei7-64"' >> conf/local.conf
 
 ##For building without x11:
 
