@@ -10,5 +10,5 @@
  * libudev >= 204 (tested). Depends on API available since libudev 183 (not tested yet).
 
 ### string
- * ICU >= 52.1 (tested)
- * libpcre >= 8.12 (tested)
+ * [ICU](http://site.icu-project.org/) >= 52.1 (tested)
+ * [libpcre](http://www.pcre.org/) >= 8.12 (tested)
