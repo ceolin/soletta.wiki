@@ -60,7 +60,7 @@
 
 With root permissions, run:
 
-    ~/yocto/poky/scripts/contrib/mkefidisk.sh /dev/<target_device> ~/yocto/poky/build/tmp/deploy/images/intel-corei7-64/core-image-minimal-intel-corei7-64.hddimg /dev/<device_on_target>
+    ~/yocto/poky/scripts/contrib/mkefidisk.sh /dev/<target_device> ~/yocto/poky/build/tmp/deploy/images/intel-corei7-64/soletta-image-intel-corei7-64.hddimg /dev/<device_on_target>
 
  * **target_device** - the device name used by your host/build system. Usualy /dev/sd[b-d] for USB stick and /dev/mmcblk0 for SD card.
 
