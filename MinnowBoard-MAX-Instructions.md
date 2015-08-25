@@ -58,4 +58,10 @@ Depending on the minnoboard when running the first time it will drop on a EFI sh
 
         bootx64
 
-Also if it is unwanted to type this command every time, just go the boot setup and configure to boot the sd card before the efi shell.
+If it is unwanted to type this command every time, just go the boot setup and change boot order to boot the sdcard or pendrive before the EFI shell.
+
+  - Boot Maintenance Manager → Boot Options → Change Boot Order
+  - Press Enter to popup the list
+  - Hghlight EFI Hard Drive and use `-` and `+` to move it to the top of the list.
+  - Press Enter and select Commit Changes and Exit
+  - Press Esc, select Reset System and press Ente
