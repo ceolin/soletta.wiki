@@ -33,7 +33,7 @@
     echo 'DISTRO_FEATURES_remove = "x11"' >> conf/local.conf
 
 ## Smallos
-It is highly recommended to build directly it, with the smallos distro:
+It is highly recommended to build directly it with the smallos distro:
 
     echo 'DISTRO = "smallos"' >> conf/local.conf
 
