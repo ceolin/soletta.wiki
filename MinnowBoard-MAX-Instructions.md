@@ -54,11 +54,11 @@ With root permissions, run:
 
 ## Boot
 
-Depending on the minnoboard when running the first time it will drop on a EFI shell. If this happens run the following.
+Depending on the minnoboard when running the first time it will drop on a EFI shell. If this happens run the following:
 
         bootx64
 
-If it is unwanted to type this command every time, just go the boot setup and change boot order to boot the sdcard or pendrive before the EFI shell.
+If it is unwanted to type this command every time, just go the boot setup and change boot order to boot the sdcard or pendrive before the EFI shell. Do the following:
 
   - Boot Maintenance Manager → Boot Options → Change Boot Order
   - Press Enter to popup the list
