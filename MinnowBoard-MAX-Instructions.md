@@ -19,7 +19,7 @@
 #### [Soletta layer](github.com/solettaproject/meta-soletta):
 
     cd ~/yocto
-    git clone git://github.com/solettaproject/meta-soletta.git`
+    git clone git://github.com/solettaproject/meta-soletta.git
     cd meta-soletta && git checkout 96f092d251177246d6632fd19d5479e09e6c8eb3
 
 ##Image generation
