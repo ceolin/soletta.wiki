@@ -1,15 +1,15 @@
 #Pre-requisites
 
- * Familiarity with yocto (point to a doc/tutorial here) + bitbake requirements (e.g. python2)
+ * Familiarity with yocto (**point to a doc/tutorial here**) + bitbake requirements (e.g. python2)
  * This guide uses ~/yocto as the path to poky and other layers. If you put them anywhere else, adjust the instructions accordingly
  * Create a directory to place yocto subdirs, e.g.:
     `mkdir ~/yocto && cd ~/yocto`
 
  * Get poky (Yocto's reference distro): `git clone git://git.yoctoproject.org/poky`
 
- * Get the [Soletta layer](github.com/solettaproject/meta-soletta): `git clone git://github.com/solettaproject/meta-soletta.git`
-
  * Get Intel layer: `git clone git://git.yoctoproject.org/meta-intel`
+
+ * Get the [Soletta layer](github.com/solettaproject/meta-soletta): `git clone git://github.com/solettaproject/meta-soletta.git`
 
 #Compiling Soletta
  
