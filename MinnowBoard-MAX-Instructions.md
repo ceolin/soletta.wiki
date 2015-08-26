@@ -72,8 +72,8 @@ By default, MinnowBoard boots to an EFI shell. If this happens, run the followin
 
 Luckily, it is possible to change this, so the board boots the sd-card / USB stick. Do the following:
 
-  - Boot Maintenance Manager → Boot Options → Change Boot Order
+  - *Boot Maintenance Manager* → *Boot Options* → *Change Boot Order*
   - Press Enter to popup the list
-  - Hghlight EFI Hard Drive and use `-` and `+` to move it to the top of the list.
-  - Press Enter and select Commit Changes and Exit
-  - Press Esc, select Reset System and press Ente
+  - Highlight *EFI Hard Drive* and use the `+` key to move it to the top of the list.
+  - Press Enter and select *Commit Changes and Exit*
+  - Press Esc, select *Reset System* and press Enter
