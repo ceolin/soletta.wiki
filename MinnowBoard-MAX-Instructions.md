@@ -35,7 +35,7 @@
     echo 'BBLAYERS += "~/yocto/meta-intel"' >> conf/bblayers.conf
     echo 'BBLAYERS += "~/yocto/meta-soletta"' >> conf/bblayers.conf
 
-####Set the specific machine to target the build with. In the case of MinnowBoard MAX, do:
+####Set the specific machine:
 
     echo 'MACHINE = "intel-corei7-64"' >> conf/local.conf
 
@@ -43,8 +43,9 @@
 
     echo 'DISTRO_FEATURES_remove = "x11"' >> conf/local.conf
 
-####Smallos
-It is highly recommended to build directly it with the smallos distro:
+####SmallOS
+
+Use the smallos distro definition, part of meta-soletta:
 
     echo 'DISTRO = "smallos"' >> conf/local.conf
 
