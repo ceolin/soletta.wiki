@@ -427,7 +427,7 @@ At the first times you try to retrieve SML may return _NaN_ as result while it d
 
 SML supports a lot of customization, even some options specific for each engine.
 
-To learn more about it, check the project's [online API](http://solettaproject.github.io/docs/sml-api/)
+To learn more about it, check the project's [online API](http://solettaproject.github.io/docs/sml/)
 
 If you prefer, it's possible to build it online
 
