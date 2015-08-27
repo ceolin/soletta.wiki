@@ -1,5 +1,6 @@
 ##Pre-requisites
 
+ * python3 and python3-jsonschema installed in the host machine.
  * Familiarity with yocto (**point to a doc/tutorial here**) + bitbake requirements (e.g. python2)
  * This guide uses **~/yocto** as the path to poky and other layers. If you put them anywhere else, adjust the instructions accordingly
  * Create a directory to place yocto subdirs, e.g.:
