@@ -33,5 +33,5 @@ Soletta Project has some components, provided by different repositories:
 Packages of Soletta are being made available for several Linux distributions, containing libsoletta and tools like sol-fbp-runner, sol-fbp-generator, etc:
 
  * Arch Linux:
-   * (AUR) [soletta](https://aur.archlinux.org/packages/soletta) for monthly updates.
+   * (AUR) [soletta](https://aur.archlinux.org/packages/soletta) for tags.
    * (AUR) [soletta-git](https://aur.archlinux.org/packages/soletta-git) for bleeding edge versions.
