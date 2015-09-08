@@ -1,0 +1,68 @@
+# Pre-requisites
+ * Yocto SDK for Galileo installed in the host computer. Download [here](https://software.intel.com/en-us/iot/hardware/edison/downloads) in 'SDK - Cross Compile Tools'
+ * You will also need Python 3 installed in the host computer (and some additional Python packages)
+   * python3-jsonschema
+ * Know how to send files to your Edison board
+ * Know how to connect to [Edison's linux terminal](https://software.intel.com/en-us/connecting-to-intel-edison-board-using-ethernet-over-usb)
+
+# Compiling Soletta
+Once the SDK is installed, it's time to setup a terminal to point to the right
+tools and paths needed to cross-compile Soletta.
+
+```
+[host]$ source <SDK_PATH>/environment-setup-core2-32-poky-linux
+[host]$ export TARGETCC=$CC
+[host]$ export TARGETAR=$AR
+[host]$ unset PKG_CONFIG_PATH
+[host]$ unset PYTHONHOME
+```
+
+## Edison Configuration
+Now is necessary to change Soletta's options to match Edison restrictions.  
+To access the configuration menu:
+```
+[host]$ make menuconfig
+```
+Go to **Core library** --> **Target platform**  
+If **linux-micro** is selected, select **dummy** instead.
+
+### Optional: Remove unnecessary *Pin Multiplexers*
+ * Go to **Core Library** --> **Pin Multiplexer** and leave only your board selected.
+
+Save the changes and exit the configuration menu.
+
+## Building
+Now a simple `make` will build Soletta:
+```
+[host]$ make
+```
+You can use `-j` option to compile faster. Check make's manual for more info (`man make`).
+
+# Installing
+Inside Soletta's directory. First, install soletta in a temporary path:
+```
+[host]$ make install DESTDIR=<TMP_PATH>
+```
+
+Pack everything:
+```
+[host]$ cd <TMP_PATH>
+[host]$ tar cvf soletta.tar *
+```
+
+Copy `soletta.tar` to Edison root dir and connect to it.
+Then:
+```
+[root@edison]$ cd /
+[root@edison]$ tar xvf soletta.tar
+```
+And Soletta should be successfully installed!
+
+# Running 'simple.fbp' sample
+
+To make sure that the installation is ok, copy the sample found in `<SOLETTA_SRC_DIR>/src/samples/flow/basics/simple.fbp` to Edison
+and try to execute:
+```
+[root@edison]$ sol-fbp-runner simple.fbp
+```
+And check if the output is displayed without errors.
