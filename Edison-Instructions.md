@@ -1,5 +1,5 @@
 # Pre-requisites
- * Yocto SDK for Galileo installed in the host computer. Download [here](https://software.intel.com/en-us/iot/hardware/edison/downloads) in 'SDK - Cross Compile Tools'
+ * Yocto SDK for Edison installed in the host computer. Download [here](https://software.intel.com/en-us/iot/hardware/edison/downloads) in 'SDK - Cross Compile Tools'
  * You will also need Python 3 installed in the host computer (and some additional Python packages)
    * python3-jsonschema
  * Know how to send files to your Edison board
