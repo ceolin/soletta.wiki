@@ -86,7 +86,7 @@ cd my_Edison_Workspace
 git clone git://git.yoctoproject.org/meta-intel-edison
 ```
 
-3- Make link to used make command:
+3- Make link to be able to use make command:
 
 ```
 ln -s meta-intel-edison/utils/Makefile.mk Makefile
