@@ -24,7 +24,7 @@ To access the configuration menu:
 [host]$ make menuconfig
 ```
 Go to **Core library** --> **Target platform**  
-If **linux-micro** is selected, select **dummy** instead.
+If **linux-micro** is selected, select **systemd** instead.
 
 ### Optional: Remove unnecessary *Pin Multiplexers*
  * Go to **Core Library** --> **Hardware Options** --> **Pin Multiplexer** and leave only your board selected.
