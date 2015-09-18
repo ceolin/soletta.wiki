@@ -92,7 +92,7 @@ And check if the output is displayed without errors.
 Unfortunately, a few extra steps are needed in order to fulfil Soletta's build requirements.
 A detailed explanation about each change can be found in the sections bellow.
 ```
-[host]$ export PYTHONHOME=/usr
+[host]$ unset PYTHONHOME
 ```
 It's recommended to create either a function or script to reproduce those steps instead of
 permanently apply the changes to `<SDK_INSTALL_PATH>/environment-setup-i586-poky-linux-uclibc`.
@@ -104,5 +104,4 @@ Soletta tools. To fix this, we will modify PYTHONHOME so the Python installed in
 host computer is used instead of the one provided by the SDK:
 ```diff
 - export PYTHONHOME=<SDK_INSTALL_PATH>/sysroots/x86_64-pokysdk-linux/usr
-+ export PYTHONHOME=/usr
 ```
