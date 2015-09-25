@@ -18,4 +18,4 @@ Board's name is then used to search for it's module. First, in the built-in modu
  
 ### Pin Mux Module Interface
 
-The interface that needs to be implement by a pinmux module can be found in ['sol-pin-mux-modules.h'](src/lib/common/include/sol-pin-mux-modules.h) file. A convenience macro is provided to make easier to declare the correct symbol that is needed so the module can be successfully loaded by Soletta library.
+The interface that needs to be implement by a pinmux module can be found in ['sol-pin-mux-modules.h'](https://github.com/solettaproject/soletta/blob/master/src/lib/common/include/sol-pin-mux-modules.h) file. A convenience macro is provided to make easier to declare the correct symbol that is needed so the module can be successfully loaded by Soletta library.
