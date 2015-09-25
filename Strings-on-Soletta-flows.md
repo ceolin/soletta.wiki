@@ -65,6 +65,8 @@ flows, namely:
   * [``unix-socket/string-reader``](#unix_socket_string_reader)
   * [``unix-socket/string-writer``](#unix_socket_string_writer)
 
+## General string utilities
+
 <a name="constant_string"></a>
 
 The most basic string node type is the *constant*. Use that to
@@ -224,6 +226,8 @@ character unescaping.
 Besides controlled constants, there's a string node to generate 16
 bytes (128 bits, v4) long UUIDs—``string/uuid``. It may be useful on
 all scenarios where an unique ID is required.
+
+## Converting to and from string packets
 
 The next important operation one needs to do on strings is to
 *convert* from them to other Soletta primitive (package) types and
@@ -428,6 +432,8 @@ out[1]: 1 (string)
 ...
 ```
 
+## Strings and security concerns
+
 <a name="unix_socket_string_reader"></a>
 <a name="unix_socket_string_writer"></a>
 
@@ -468,6 +474,8 @@ like:
 ...
 ```
 
+## Strings over the network
+
 <a name="http_server_string"></a>
 <a name="http_client_string"></a>
 
@@ -486,6 +494,8 @@ This would output a string packet with ``Hello from the server`` as
 contents. The client node also does HTTP posts, if needed.
 
 <a name="persistence_string"></a>
+
+## Persisting strings on non-volatile memory
 
 All the samples shown so far have an initial string packet declared
 explicitly. In order to aid in storing previous flow execution string
