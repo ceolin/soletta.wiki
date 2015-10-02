@@ -17,7 +17,7 @@
     git clone git://git.yoctoproject.org/meta-intel
     cd meta-intel && git checkout adc8064908409d29b9f6a7f0710be400769807af
 
-#### [Soletta layer](github.com/solettaproject/meta-soletta):
+#### [Soletta layer](http://github.com/solettaproject/meta-soletta):
 
     cd ~/yocto
     git clone git://github.com/solettaproject/meta-soletta.git
