@@ -14,6 +14,10 @@ More details about it can be found on [README](https://github.com/solettaproject
 
 See [[Contributing]]
 
+## Porting to other OSes
+
+See [[Porting]]
+
 # Documentation
 The [[Documentation]] page has a more comprehensive list of Soletta's documentation (i.e C API, flows etc).
 
