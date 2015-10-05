@@ -156,3 +156,20 @@ Dynamic memory is also heavily used, so in order for the flow to work, the OS an
 
 FBP applications are scripts written using FBP notation, that under Linux can be executed using `sol-fbp-runner`. For other cases, Soletta also has the `sol-fbp-generator`, that takes an FBP application and converts it into C code, that can then be compiled to run on other systems. Naturally, this means that either Soletta needs to be available on the host doing to cross compile, or at least it should have a static version of the generator built.
 The generator takes as input the FBP files that compose the application, plus the JSON descriptions of the node types that is generated during the build, and can be found under the build directory in `soletta_sysroot/usr/share/soletta/flow/descriptions`.
+
+Example, the following FBP (located in `src/samples/flow/basics/simple.fbp`)
+
+```
+timer(timer:interval=1000) OUT -> IN toggle(boolean/toggle)
+toggle OUT -> IN console_toggle(console)
+toggle OUT -> IN not(boolean/not)
+not OUT -> IN console_not(console)
+```
+
+Can be turned into a C program to be built for any system that has flow already working with
+
+```
+sol-fbp-generator -I $PATH_TO_SOLETTA/build/soletta_sysroot/usr/share/soletta/flow/descriptions simple.fbp simple.c
+```
+
+Then the generated `simple.c` would be the intended application's code to build for the target OS.
