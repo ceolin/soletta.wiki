@@ -1,5 +1,16 @@
 Porting Soletta to a new OS requires a good level of knowledge of both the target OS, and how Soletta deals with them. The following sections detail the necessary steps on the Soletta side, from specifying the toolchain, to how platform specific implementations are handled in the code.
 
+# TL;DR
+
+ * Set up proper toolchain, by setting the `TOOLCHAIN_PREFIX` variable accordinly (eg. `arm-none-eabi-`)
+ * Set proper `CFLAGS` and `LDFLAGS`
+ * In `data/jsons/dependencies.json`, add a way to uniquely identify the OS, as well as any other dependencies you might want to check
+ * In `Kconfig`, for the `BASE_OS` entry, add one matching your OS, as well as the respective file in `tools/build/Kconfig.$BASE_OS`
+   * Use one of the pre-existing ones as a reference on how to enable Soletta features as they are ported
+ * In `src/lib/common/include/sol-mainloop.h`, if necessary, define `SOL_MAIN_DEFAULT` to match the application entry point as required by your OS
+ * Implement the main loop primitives in `src/lib/common/sol-mainloop-impl-$YOUROS.c`, add the file and any other needed in `src/lib/common/Makefile`
+ * With the basic main loop working, move on to the other subsystems
+
 # Build system and dependencies
 
 Soletta uses Kconfig to configure the build, and a series of custom made Makefiles to execute that build. In order for the configuration to have options that make sense under the system it's going to be built for, it needs to check that any required dependencies are met. This is achieved by the build system running a script that will generate a set of basic configuration entires for Kconfig to use, and for the dependencies to be checked correctly, the right toolchain needs to be used.
@@ -87,7 +98,7 @@ Supported keys:
 
 In order for Kconfig to know what configuration options are available for the target OS, it needs to first know what that OS is. We do this by treating the OS as a dependency like any other. These dependencies should be something that identifies as uniquely as possible the target OS. For example, for Linux and Contiki, there are checks to see if we can build using specific headers, respectively, `<linux/ioctl.h>` and `<contiki.h>`. For RIOT, the build will always define `RIOT_CPU`.
 
-Once the dependency checker recognizes the OS, the main `Kconfig` file checks for the presence of these variables and loads an OS specific file that tells the configuration system what features are available for that OS, given the detected dependencies.
+Once the dependency checker recognizes the OS, the main `Kconfig` file checks for the presence of these variables and loads an OS specific file that tells the configuration system what features are available for that OS, given the detected dependencies. These files are located under `tools/build/Kconfig.$OSNAME`.
 
 For example, when building for Linux, `HAVE_LINUX` will be set to `y`, and so the file `tools/build/Kconfig.linux` will be loaded.
 
