@@ -123,7 +123,7 @@ Different OSes might have different requirements on how the entry point of the a
 
 Main loop functions are implemented by a user facing set of functions, defined in `src/lib/common/sol-mainloop.c`, that internally will call the specific implementations. The functions each port needs to implement are declared in `src/lib/common/sol-mainloop-impl.h`, and should be defined by a port specific file in the form `src/lib/common/sol-mainloop-impl-$PORTNAME.c`, which should be conditionally added, along with any other necessary files, to the `obj-core` object in the `Makefile` under the same directory.
 
-Timeouts and idlers have a common implementation in `sol-mainloop-common.c` that can be used by ports by including this file along with their implementation in the `Makefile`. The only requirement these have is that timeout makes use of `sol_util_timespec_get_current()`, to get the current monotonic time, and should be appropriately implemented by each port in `src/shared/sol-util-$PORTNAME.c`.
+Timeouts and idlers have a common implementation in `sol-mainloop-common.c` that can be used by ports by including this file along with their implementation in the `Makefile`. The only requirement these have is that timeout makes use of `sol_util_timespec_get_current()`, to get the current monotonic time, and should be appropriately implemented by each port in `src/shared/sol-util-impl-$PORTNAME.c`.
 
 Other primitives the main loop supports are file handlers and child process monitoring, currently only used by the Linux port.
 
@@ -134,7 +134,7 @@ Some ports may have specific needs, such as Contiki, that implements the loop it
 
 Access to peripherals, such as GPIO, PWM or I2C is done through the abstractions provided by the I/O library in `src/lib/io`.
 
-The convention is to have a configuration struct passed to the `open` function of each abstraction, describing how a specific device should be opened. Unlike the main loop functions, there is no public API calling internal `impl` functions here, but the whole API is implemented by the port, as for example, `sol-gpio-linux.c`. If there's a need to change the configuration of an already opened device, then it first needs to be closed and opened again with different parameters.
+The convention is to have a configuration struct passed to the `open` function of each abstraction, describing how a specific device should be opened. Unlike the main loop functions, there is no public API calling internal `impl` functions here, but the whole API is implemented by the port, as for example, `sol-gpio-impl-linux.c`. If there's a need to change the configuration of an already opened device, then it first needs to be closed and opened again with different parameters.
 
 For devices where the OS may call user functions from an interrupt context it's up to the implementation to integrate them with the main loop. This needs to be done in a manner that's transparent for users of Soletta itself, so that the code remains portable without having to consider the implications of possibly calling other functions from such interrupt contexts.
 
