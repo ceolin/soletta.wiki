@@ -37,13 +37,13 @@ Soletta Project has some components, provided by different repositories:
 
 Packages of Soletta are being made available for Linux distributions, containing libsoletta and tools like sol-fbp-runner and sol-fbp-generator. If you have any issue related to these packages, please, [report it here] (https://github.com/solettaproject/soletta-packaging/issues/new). Those interested in contributing to the packaging, check [soletta-packaging](https://github.com/solettaproject/soletta-packaging) out.
 
-## Arch Linux:
+## Arch Linux
 
 Packages for Arch Linux are available in AUR:
    * [soletta](https://aur.archlinux.org/packages/soletta) for releases.
    * [soletta-git](https://aur.archlinux.org/packages/soletta-git) for bleeding edge versions (master branch).
  
-## Ubuntu:
+## Ubuntu
 
 Ubuntu packages are published in the official [Soletta Project PPA](https://launchpad.net/~solettaproject/+archive/ubuntu/packages). You can add this PPA to your system's Software Source by using add-apt-repository:
 
