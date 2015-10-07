@@ -47,20 +47,20 @@ Packages for Arch Linux are available in AUR:
 
 Ubuntu packages are published in the official [Soletta Project PPA](https://launchpad.net/~solettaproject/+archive/ubuntu/packages). You can add this PPA to your system's Software Source by using add-apt-repository:
 
-> add-apt-repository ppa:solettaproject/packages
+    add-apt-repository ppa:solettaproject/packages
 
 Or by doing it manually using your preferred text editor, editing /etc/apt/source.list.d/solettaproject.list (replacing VERSION with your current Ubuntu version - there are packages for Trusty, Vivid and Willy):
 
-> deb http://ppa.launchpad.net/solettaproject/packages/ubuntu VERSION main
-> deb-src http://ppa.launchpad.net/solettaproject/packages/ubuntu VERSION main
+    deb http://ppa.launchpad.net/solettaproject/packages/ubuntu VERSION main
+    deb-src http://ppa.launchpad.net/solettaproject/packages/ubuntu VERSION main
 
 Then, run:
 
-> apt-get update
-> apt-get install libsoletta
+    apt-get update
+    apt-get install libsoletta
 
 This will install the library and sol-fbp-runner, which is the tool that allows you to execute FBP files. Additional modules can be installed, check them out by running:
 
-> apt-cache search libsoletta-flow-module
+    apt-cache search libsoletta-flow-module
 
 If you feel brave enough, install **libsoletta-dev** to get the development files and additional tools (e.g. sol-fbp-generator).
