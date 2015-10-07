@@ -49,10 +49,10 @@ Ubuntu packages are published in the official [Soletta Project PPA](https://laun
 
 > add-apt-repository ppa:solettaproject/packages
 
-Or by doing it manually using your preferred text editor, editing /etc/apt/source.list.d/solettaproject.list (replacing YOUR_UBUNTU_VERSION_HERE with your current Ubuntu version - there are packages for Trusty, Vivid and Willy):
+Or by doing it manually using your preferred text editor, editing /etc/apt/source.list.d/solettaproject.list (replacing VERSION with your current Ubuntu version - there are packages for Trusty, Vivid and Willy):
 
-> deb http://ppa.launchpad.net/solettaproject/packages/ubuntu YOUR_UBUNTU_VERSION_HERE main
-> deb-src http://ppa.launchpad.net/solettaproject/packages/ubuntu YOUR_UBUNTU_VERSION_HERE main
+> deb http://ppa.launchpad.net/solettaproject/packages/ubuntu VERSION main
+> deb-src http://ppa.launchpad.net/solettaproject/packages/ubuntu VERSION main
 
 Then, run:
 
