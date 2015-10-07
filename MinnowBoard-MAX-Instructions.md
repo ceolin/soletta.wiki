@@ -9,7 +9,7 @@
 ####poky (Yocto's reference distro):
 
     git clone git://git.yoctoproject.org/poky
-    cd poky && git checkout a3d228a484cf471e999b6537987e2897d8a7bd4e
+    cd poky && git checkout 3a5e46b6ed483e43251da7e328b9299189997722
 
 ####Intel layer: 
     
@@ -21,7 +21,7 @@
 
     cd ~/yocto
     git clone git://github.com/solettaproject/meta-soletta.git
-    cd meta-soletta && git checkout v1
+    cd meta-soletta && git checkout v2
 
 ##Image generation
  
