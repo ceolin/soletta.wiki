@@ -27,6 +27,7 @@ Before sending patches please run our tests:
 ```
     make check
     make check-fbp
+    make check-fbp-bin
 ```
 
 If you did changes in C, please check your memory using Valgrind (to catch memory errors such as leaks and invalid access) and the overall coverage of your tests:
