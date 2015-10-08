@@ -5,7 +5,7 @@ Some of these examples are meant to be executed on specific boards (e.g. MinnowB
 * [[Samples:C API]]
 * [[Samples:Calamari Lure]] (MinnowBoard MAX)
 * [[Samples:Foosball]]
-* [[Samples:Galileo Grove Kit]]
+* [[Samples:Grove Kit]]
 * [[Samples:GTK gallery]]
 * [[Samples:I/O]]
 * [[Samples:Led strip]]
