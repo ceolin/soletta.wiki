@@ -1,2 +1,2 @@
 List of presentations related to Soletta Project:
- * Presentation Name - Event - Date - Links (slides, records, etc)
+ * Soletta Workshop at LHC (lhc.net.br) - 08/10/2015
