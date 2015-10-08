@@ -19,7 +19,9 @@ See [[Contributing]]
 See [[Porting]]
 
 # Documentation
-The [[Documentation]] page has a more comprehensive list of Soletta's documentation (i.e C API, flows etc).
+
+* [[Documentation]] - This page has a more comprehensive list of Soletta's documentation (i.e C API, flows etc).
+* [[Samples]]
 
 See also the [[Presentations]] page.
 
