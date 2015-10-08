@@ -38,12 +38,12 @@ Now a simple `make` will build Soletta:
 ```
 You can use `-j` option to compile faster. Check make's manual for more info (`man make`).
 
-# Connect to Edison by Ethernet over USB
+## Connect to Edison by Ethernet over USB
 
 ```
   sudo ifconfig usb0 192.168.2.2
 ```
-Connect to your board using the IP address ``192.168.2.15``.
+Connect to your board using the IP address ``192.168.2.15``. Exchange ``usb0`` by any other network interface that your distro lists on ``ifconfig``'s output.
 
 # Installing
 Inside Soletta's directory. First, install soletta in a temporary path:
