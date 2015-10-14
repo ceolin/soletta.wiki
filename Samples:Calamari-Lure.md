@@ -4,7 +4,7 @@ Calamari Lure samples
 ### [calamari-7seg-value.fbp](https://github.com/solettaproject/soletta/blob/master/src/samples/flow/minnow-calamari/calamari-7seg-value.fbp)
 
 Uses a timer to loop an accumulator from 0 to 15 and display using
-Intel MinnowBoard's Calamari Lure 7-segment display.
+MinnowBoard's Calamari Lure 7-segment display.
 It is an example of:
 
 - wallclock/second node type (emits a package per second)
@@ -20,6 +20,14 @@ It is an example of:
  
 *Expected behavior/results*: Upon the sample execution, the seven segments display must start to display hexadecimal numbers, from 0 to F, one per second.
 
+### [calamari-7seg-segments.fbp](https://github.com/solettaproject/soletta/blob/master/src/samples/flow/minnow-calamari/calamari-7seg-segments.fbp)
+
+*Diagram*:
+
+![calamari-7seg-segments.svg](http://solettaproject.github.io/docs/svg/src/samples/flow/minnow-calamari/calamari-7seg-segments.svg "calamari-7seg-segments")
+
+*Expected behavior/results*: Upon the sample execution, the seven segments display will show the letters of
+the word 'PLAY'.
 
 ### [calamari-led.fbp](https://github.com/solettaproject/soletta/blob/master/src/samples/flow/minnow-calamari/calamari-led.fbp)
 
