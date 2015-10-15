@@ -21,7 +21,7 @@
 
     cd ~/yocto
     git clone git://github.com/solettaproject/meta-soletta.git
-    cd meta-soletta && git checkout v2
+    cd meta-soletta && git checkout v4
 
 ##Image generation
  
