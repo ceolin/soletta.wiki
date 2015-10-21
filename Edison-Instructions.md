@@ -115,7 +115,11 @@ echo 'FULL_PATH_TO_META_SOLETTA' >> out/current/build/conf/bblayers.conf
 
 Replace FULL_PATH_TO_META_SOLETTA to actual path where meta-soletta was cloned.
 
+5.1- Add soletta-dev-app to be built along with its dependencies (Optional)
 
+```
+echo 'IMAGE_INSTALL_append = " soletta-dev-app graphviz git"' >> out/current/build/conf/local.conf
+```
 6- Build Intel Edison Yocto distribution:
 
 ```
