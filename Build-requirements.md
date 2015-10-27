@@ -16,7 +16,7 @@ http-server|libmicrohttpd |>=0.9.43   | yes      |
 js | duktape | | yes | `git submodule init && git submodule update` to fetch the code
 
 ## Features
-Nodetype | Dependency | version | optional | comment
+Feature | Dependency | version | optional | comment
 -----------|-----------|---------|----------|---------
 oic-server | tinycbor | >= 0.2 | yes |  `git submodule init && git submodule update` to fetch the code
 MQTT | mosquitto | | yes |
