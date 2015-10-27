@@ -13,6 +13,22 @@
  * Know how to send files to Galileo board
  * Know how to connect to [Galileo's linux terminal](https://communities.intel.com/thread/46335)
 
+# Fetch Soletta's source code
+
+As the first step, you need to fetch Soletta's source code. It can be done by either cloning the git repository or downloading a tar.gz from a specific tag:
+
+    git clone git://github.com/solettaproject/soletta
+
+or for example v1_beta10:
+
+    wget https://github.com/solettaproject/soletta/archive/v1_beta10.tar.gz
+
+Then, inside the Soletta's directory, be sure to run the following commands:
+
+    git submodule init && git submodule update
+
+This will make git fetch the source code of the submodules. It is needed to enable some features, like the JavaScript nodetype.
+
 # Compiling Soletta
 Once the SDK is installed, it's time to setup a terminal to point to the right
 tools and paths needed to cross-compile Soletta.
@@ -27,8 +43,9 @@ If the official SDK is being used, follow the steps found [here](#galileos-offic
 [host]$ unset PKG_CONFIG_PATH
 ```
 
+
 ## Galileo Configuration
-Now is necessary to change Soletta's options to match Galileo restrictions.  
+Now is necessary to change Soletta's options to match Galileo restrictions.
 To access the configuration menu:
 ```
 [host]$ make menuconfig
