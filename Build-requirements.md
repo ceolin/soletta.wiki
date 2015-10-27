@@ -8,9 +8,11 @@ python-jsonschema | | no        |
 
 
 ## Node types dependencies
-Dependency | version | optional | comment
------------|---------|----------|---------
-libudev    |>=204    | yes      |Depends on API available since libudev 183 (but 183 was not tested yet).
+Nodetype | Dependency | version | optional | comment
+-----------|-----------|---------|----------|---------
+udev |libudev    |>=204    | yes      |Depends on API available since libudev 183 (but 183 was not tested yet).
+http-client|libcurl |   | yes      |
+http-server|libmicrohttpd |>=0.9.43   | yes      |
 
 ### String
 Dependency | version | optional | comment
