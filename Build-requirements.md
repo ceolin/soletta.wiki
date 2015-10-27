@@ -19,6 +19,7 @@ js | duktape | | yes | `git submodule init && git submodule update` to fetch the
 Nodetype | Dependency | version | optional | comment
 -----------|-----------|---------|----------|---------
 oic-server | tinycbor | >= 0.2 | yes |  `git submodule init && git submodule update` to fetch the code
+MQTT | mosquitto | | yes |
 
 ### String
 Dependency | version | optional | comment
