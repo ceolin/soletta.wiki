@@ -11,6 +11,7 @@ python-jsonschema | | no        |
 Nodetype | Dependency | version | optional | comment
 -----------|-----------|---------|----------|---------
 udev |libudev    |>=204    | yes      |Depends on API available since libudev 183 (but 183 was not tested yet).
+gtk | GTK+3 | >= 3.1X | yes | Enables GTK widgets to emulate hardware components
 http-client|libcurl |   | yes      |
 http-server|libmicrohttpd |>=0.9.43   | yes      |
 js | duktape | | yes | `git submodule init && git submodule update` to fetch the code
