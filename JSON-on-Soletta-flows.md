@@ -91,6 +91,7 @@ my_json_string OUT -> IN json_array_converter OUT -> IN json_get_int
 json_get_int INT -> IN output(console)
 ```
 
+<a name="json_path"></a>
 ### Use JSON Path to index a JSON Object or Array
 
 Complex JSON Objects or Arrays may be difficult to index using json/object-get-key or json/array-get-at-index nodes. We may need to go through multiple layers of objects and arrays until we find the element we are looking for. To make it easier to select elements from a JSON Array or Object, Soletta provide nodes that uses JSON path to index an specific element. More information about JSON path notation can be found at http://goessner.net/articles/JsonPath/
@@ -169,4 +170,66 @@ json_array_converter(converter/string-to-json-array)
 json_get_elements(json/array-get-all-elements)
 my_json_string OUT -> IN json_array_converter OUT -> IN json_get_elements
 json_get_elements INT -> IN output(console)
+```
+
+## Create a new JSON Object or JSON Array
+
+In some cases we don't have a JSON object or array, but we want to create one from scratch. We may want that to use it to make an http request for example. Soletta provides us nodes to create JSON Object and Arrays using keys and index or JSON Path syntax as specified in [Use JSON Path to index a JSON Object or Array](#json_path) section.
+
+<a name="json_create_object"></a>
+
+To create a JSON Object from scratch and print it to console:
+
+```
+DECLARE=pair:composed-new:KEY(string)|VALUE(int)
+
+create_json(json/create-object)
+_(constant/string:value="key") OUT -> KEY int_pair(pair)
+_(constant/int:value=3) OUT -> VALUE int_pair
+int_pair OUT -> INT create_json
+int_pair OUT -> CREATE create_json
+create_json OUT -> IN output(console)
+```
+
+<a name="json_create_array"></a>
+
+To create a JSON Array from scratch and print it to console:
+
+```
+create_json(json/create-array)
+_(constant/int:value=1) OUT -> INT create_json
+_(constant/int:value=2) OUT -> INT create_json
+_(constant/int:value=3) OUT -> INT create_json
+_(constant/empty) OUT -> CREATE create_json
+create_json OUT -> IN output(console)
+```
+
+<a name="json_create_object_path"></a>
+
+To create a JSON Object from scratch and print it to console, using JSON path:
+
+```
+DECLARE=pair:composed-new:KEY(string)|VALUE(int)
+
+create_json(json/create-object-path)
+_(constant/string:value="$.my_element[0].key") OUT -> KEY int_pair(pair)
+_(constant/int:value=3) OUT -> VALUE int_pair
+int_pair OUT -> INT create_json
+int_pair OUT -> CREATE create_json
+create_json OUT -> IN output(console)
+```
+
+<a name="json_create_array_path"></a>
+
+To create a JSON Array from scratch and print it to console, using JSON path:
+
+```
+DECLARE=pair:composed-new:KEY(string)|VALUE(int)
+
+create_json(json/create-array-path)
+_(constant/string:value="$[0].my_element[0].key") OUT -> KEY int_pair(pair)
+_(constant/int:value=3) OUT -> VALUE int_pair
+int_pair OUT -> INT create_json
+int_pair OUT -> CREATE create_json
+create_json OUT -> IN output(console)
 ```
