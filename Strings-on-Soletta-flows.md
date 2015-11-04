@@ -13,10 +13,10 @@ error packets as output.
 Soletta has plenty of utility nodes dealing with strings on your
 flows, namely:
 
-* [Constant](http://solettaproject.github.io/docs/nodetypes/#category_39)
+* [Constant](http://solettaproject.github.io/docs/nodetypes/#category_41)
   * [``constant/string``](#constant_string)
 
-* [String](http://solettaproject.github.io/docs/nodetypes/#category_15)
+* [String](http://solettaproject.github.io/docs/nodetypes/#category_17)
   * [``string/compare``](#string_compare)
   * [``string/concatenate``](#string_concatenate)
   * [``string/starts-with``](#string_starts_with)
