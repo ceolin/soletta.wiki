@@ -17,7 +17,6 @@ In Soletta, there are two different packet types used exclusively to hold JSON e
   * [``json/array-get-all-elements``](#json_array_get_all_elements)
   * [``json/create-array``](#json_create_array)
   * [``json/create-object``](#json_create_object)
-  * [``json/create-object``](#json_create_object)
   * [``json/create-array-path``](#json_create_array_path)
   * [``json/create-object_path``](#json_create_object_path)
 
