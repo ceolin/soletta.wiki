@@ -37,32 +37,4 @@ Soletta Project has some components, provided by different repositories:
 
 # Packages
 
-Packages of Soletta are being made available for Linux distributions, containing libsoletta and tools like sol-fbp-runner and sol-fbp-generator. If you have any issue related to these packages, please, [report it here] (https://github.com/solettaproject/soletta-packaging/issues/new). Those interested in contributing to the packaging, check [soletta-packaging](https://github.com/solettaproject/soletta-packaging) out.
-
-## Arch Linux
-
-Packages for Arch Linux are available in AUR:
-   * [soletta](https://aur.archlinux.org/packages/soletta) for releases.
-   * [soletta-git](https://aur.archlinux.org/packages/soletta-git) for bleeding edge versions (master branch).
- 
-## Ubuntu
-
-Ubuntu packages are published in the official [Soletta Project PPA](https://launchpad.net/~solettaproject/+archive/ubuntu/packages). You can add this PPA to your system's software source by using add-apt-repository:
-
-    add-apt-repository ppa:solettaproject/packages
-
-Or by doing it manually using your preferred text editor, editing **/etc/apt/source.list.d/solettaproject-pkgs.list** (replacing VERSION with your current Ubuntu version - trusty, vivid or willy):
-
-    deb http://ppa.launchpad.net/solettaproject/packages/ubuntu VERSION main
-    deb-src http://ppa.launchpad.net/solettaproject/packages/ubuntu VERSION main
-
-Then, run:
-
-    apt-get update
-    apt-get install libsoletta
-
-This will install the library and sol-fbp-runner, which is the tool that allows you to execute FBP files. Additional modules can be installed, check them out by running:
-
-    apt-cache search libsoletta-flow-module
-
-If you feel brave enough, install **libsoletta-dev** to get the development files and additional tools (e.g. sol-fbp-generator).
+See [[Packages]]
