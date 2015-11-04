@@ -6,6 +6,14 @@ Portable and scalable, it abstracts details of hardware and OS, enabling develop
 
 More details about it can be found on [README](https://github.com/solettaproject/soletta/blob/master/README.md)
 
+# Try it now!
+
+If you happen to have a supported board supported by our Yocto [meta-soletta](https://github.com/solettaproject/meta-soletta) (Intel MinnowBoard MAX or Intel Edison, we need help to support more boards such as BeagleBone and Raspberry Pi), then check our pre-built images:
+ * https://github.com/solettaproject/meta-soletta/releases
+
+They come with a web-based IDE that allows you to easily try Soletta, the [Soletta Development Application](https://github.com/solettaproject/soletta-dev-app/)! No extra tools required, just boot that image in your board, plug it to a network with DHCP, find the board using Avahi/Zeroconf and reach its web-IDE. Then you can edit your FBP (Flow-Based Programs) and run then right in that board! We even ship with couple of samples to get you going.
+
+
 # Community
  * IRC: #soletta (freenode)
  * Mail lists: http://lists.solettaproject.org
