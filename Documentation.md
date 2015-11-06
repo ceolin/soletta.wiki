@@ -2,6 +2,7 @@
 * [Node types API](http://solettaproject.github.io/docs/nodetypes/)
 * [[Logic constructs on Soletta flows]]
 * [[Strings on Soletta flows]]
+* [[HTTP on Soletta flows]]
 
 # C Programming
  * [C API](http://solettaproject.github.io/docs/c-api/)
