@@ -1,7 +1,21 @@
 # Board Detection
 
-In order to determine which pinmux module needs to be load, Soletta makes use of a board detection infrastructure. This infrastructure searches for the board name in the following order:
+In order to discover the underlying board, Soletta searches for the board name in the following places in the listed order:
 
 * SOL_BOARD_NAME environment variable (Linux)
 * BOARD_NAME value configured during the build
 * Detect the board by processing the rules found in 'board_detect.json' (Linux)
+
+## Board Detection File
+
+Board detection files are 'json' files that are in compliance with this json schema(LINK PRO SCHEMA AQUI) that allows one to describe a set of rules that are used to identify a given board. In general, the file is an array of 'boards', on which each element is a 'board definition' (or 'board entry'). Soletta traverses the list until a successful validation occurs, so the order on which the boards are listed is important and can be used on your favor (or not ;) ).
+
+## Board Definition
+
+A 'board definition' is composed by the board 'name' and a 'validation array'. A successfully validation occurs when each 'rule' in the 'validation array' succeed. Than, 'name' string is used by Soletta as the current board name.
+
+## Validation Rule
+
+A 'validation rule' or just 'rule' has three parts: file_path, match array, dont_match array. Only 'file_path' is required and in this case a rule succeed if the file exists.
+
+'match' is an array of regular expressions that should have at least one match in the file pointed by 'file_path'. While 'dont_match' is the same except that the expressions can't match the content of the file.
