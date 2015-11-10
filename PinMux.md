@@ -8,7 +8,7 @@ Since the multiplexer implementation differs a lot between boards, it would be p
 
 ### Board Detection
 
-See Board-Detection for detailed info about the detection process.
+See [[Board Detection]] for detailed info about the detection process.
 
 Board's name is then used to search for it's module. First, in the built-in modules list and then for `<DESTDIR>/lib/soletta/modules/pin-mux/<board_name>.so`.
  
