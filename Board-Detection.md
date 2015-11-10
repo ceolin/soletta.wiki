@@ -1,5 +1,3 @@
-# Board Detection
-
 In order to discover the underlying board, Soletta searches for the board name in the following places in the listed order:
 
 * SOL_BOARD_NAME environment variable (Linux)
