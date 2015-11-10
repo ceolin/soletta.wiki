@@ -8,7 +8,7 @@ In order to discover the underlying board, Soletta searches for the board name i
 
 ## Board Detection File
 
-Board detection files are 'json' files that are in compliance with this json schema(LINK PRO SCHEMA AQUI) that allows one to describe a set of rules that are used to identify a given board. In general, the file is an array of 'boards', on which each element is a 'board definition' (or 'board entry'). Soletta traverses the list until a successful validation occurs, so the order on which the boards are listed is important and can be used in your favor (or not ;) ).
+Board detection files are 'json' files that are in compliance with [this json schema](https://github.com/solettaproject/soletta/blob/master/data/schema/board-detect.schema) that allows one to describe a set of rules that are used to identify a given board. In general, the file is an array of 'boards', on which each element is a 'board definition' (or 'board entry'). Soletta traverses the list until a successful validation occurs, so the order on which the boards are listed is important and can be used in your favor (or not ;) ).
 
 ## Board Definition
 
@@ -18,4 +18,4 @@ A 'board definition' is composed by the board 'name' and a 'validation array'. A
 
 A 'validation rule' or just 'rule' has three parts: file_path, match array, dont_match array. Only 'file_path' is required and in this case a rule succeed if the file exists.
 
-'match' is an array of regular expressions that should have at least one match in the file pointed by 'file_path'. While 'dont_match' is the same except that the expressions can't match the content of the file.
+'match' is an array of regular expressions that should have at least one match in the file pointed by 'file_path'. While 'dont_match' is the same except that the expressions cannot match the content of the file.
