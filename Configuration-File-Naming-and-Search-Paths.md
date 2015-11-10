@@ -1,3 +1,4 @@
+When running flows that depends 
 ```
-<board>-<app name>.json
+sol-flow-<board>-<app name>.json
 ```
