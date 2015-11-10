@@ -14,7 +14,7 @@ In order to determine which pinmux module needs to be load, Soletta makes use of
 * BOARD_NAME value configured during the build
 * Detect the board by processing the rules found in 'board_detect.json' (Linux)
 
-Board's name is then used to search for it's module. First, in the built-in modules list and then for <DESTDIR>/lib/soletta/modules/pin-mux/<board_name>.so.
+Board's name is then used to search for it's module. First, in the built-in modules list and then for `<DESTDIR>/lib/soletta/modules/pin-mux/<board_name>.so`.
  
 ### Pin Mux Module Interface
 
