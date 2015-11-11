@@ -48,10 +48,10 @@ respective types they treat. Naturally, the get method will produce output on th
 ``OUT`` ports with the value coming from the respective server node. We have four
 types of basic type client nodes:
 
-- [``http-client/int``]<a name="http_client_int"></a>
-- [``http-client/float``]<a name="http_client_float"></a>
-- [``http-client/boolean``]<a name="http_client_boolean"></a>
-- [``http-client/string``]<a name="http_client_string"></a>
+- ``http-client/int``<a name="http_client_int"></a>
+- ``http-client/float``<a name="http_client_float"></a>
+- ``http-client/boolean``<a name="http_client_boolean"></a>
+- ``http-client/string``<a name="http_client_string"></a>
 
 It makes a request, both methods GET and POST are possible, for an url
 and parse the response to its type. These nodes were designed to be used
@@ -85,9 +85,9 @@ requests without try to parse the response's contents. Using these
 nodes the one will be able to enforce the content-type and with the
 properly node get the converted output.
 
-- [``http-client/get-string``]<a name="http_client_get_string"></a>
-- [``http-client/get-blob``]<a name="http_client_get_blob"></a>
-- [``http-client/get-json``]<a name="http_client_get_json"></a>
+- ``http-client/get-string``<a name="http_client_get_string"></a>
+- ``http-client/get-blob``<a name="http_client_get_blob"></a>
+- ``http-client/get-json``<a name="http_client_get_json"></a>
 
 If one wants to get the entire contents of a web page, the
 ``http-client/get-string`` does the job:
@@ -119,13 +119,13 @@ timeout, method, query parameters, content type, user/password,
 cookies, and so on. This family of low level HTTP requests is made up
 by the following nodes: (..list...) Here's an example of their usage
 
-- [``http-client/request``]<a name="http_client_request"></a>
-- [``http-client/get-url``]<a name="http_client_get_url"></a>
-- [``http-client/get-response-code``]<a name="http_client_get_response_code"></a>
-- [``http-client/get-content-type``]<a name="http_client_get_content_type"></a>
-- [``http-client/get-content``]<a name="http_client_get_content"></a>
-- [``http-client/get-headers``]<a name="http_client_get_headers"></a>
-- [``http-client/get-cookies``]<a name="http_client_get_cookies"></a>
+- ``http-client/request``<a name="http_client_request"></a>
+- ``http-client/get-url``<a name="http_client_get_url"></a>
+- ``http-client/get-response-code``<a name="http_client_get_response_code"></a>
+- ``http-client/get-content-type``<a name="http_client_get_content_type"></a>
+- ``http-client/get-content``<a name="http_client_get_content"></a>
+- ``http-client/get-headers``<a name="http_client_get_headers"></a>
+- ``http-client/get-cookies``<a name="http_client_get_cookies"></a>
 
 
 ```
@@ -156,11 +156,11 @@ All nodes bind to all host's interfaces in the port specified in the
 options. If no port is given the node uses the default port set on
 build. The server nodes are the following:
 
-- [``http-server/int``]<a name="http_server_int"></a>
-- [``http-server/string``]<a name="http_server_string"></a>
-- [``http-server/boolean``]<a name="http_server_boolean"></a>
-- [``http-server/float``]<a name="http_server_float"></a>
-- [``http-server/static``]<a name="http_server_static"></a>
+- ``http-server/int``<a name="http_server_int"></a>
+- ``http-server/string``<a name="http_server_string"></a>
+- ``http-server/boolean``<a name="http_server_boolean"></a>
+- ``http-server/float``<a name="http_server_float"></a>
+- ``http-server/static``<a name="http_server_static"></a>
 
 The following example shows how to expose a resource, like a led,
 using a HTTP server. In this example the led can be controlled through
@@ -198,7 +198,7 @@ The OAUTH node simplifies the oauth's authentication process. It makes easy
 one get the access tokens from web services that uses this kind of
 authentication.
 
-- [``oauth/v1``]<a name="oauth_v1"></a>
+- ``oauth/v1``<a name="oauth_v1"></a>
 
 The following example can be used to authenticate one on twitter:
 
