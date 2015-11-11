@@ -3,6 +3,7 @@
 * [[Logic constructs on Soletta flows]]
 * [[Strings on Soletta flows]]
 * [[HTTP on Soletta flows]]
+* [[Configuration File Naming and Search Paths]]
 
 # C Programming
  * [C API](http://solettaproject.github.io/docs/c-api/)
