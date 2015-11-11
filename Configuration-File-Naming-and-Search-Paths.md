@@ -11,4 +11,6 @@ For each directory it searches, Soletta tries to find the following files:
 * `sol-flow-<board name>.json`
 * `sol-flow.json`
 
+Where `<boad name>` is the name returned by [Board Detection] if a board is successfully detected and `<app name>` is the file name of the .fbp being executed without extension, i.e. 'foo' for 'foo.fbp'.
+
 Search stops as soon a matching configuration file is found.
