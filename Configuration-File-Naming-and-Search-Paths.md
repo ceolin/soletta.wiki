@@ -4,7 +4,7 @@ When running a .fbp files, Soletta searches for Flow Configuration Files (conffi
 * Application directory, that is the folder of the .fbp that is being executed
 * The directory pointed by 'PKGSYSCONFDIR', usually `/etc/soletta`.
 
-For each directory it searches, Soletta tries to find the following files:
+For each directory, Soletta tries to find the following files:
 
 * `sol-flow-<board name>-<app name>.json`
 * `sol-flow-<app name>.json`
