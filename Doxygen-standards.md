@@ -10,6 +10,13 @@ Doxygen supports many ways to write docs, so we'll try to follow some standards 
 
 **Macros must be documented too**
 
+ * [Functions](#functions)
+ * [Structs and enums](#structs-and-enums)
+ * [Groups](#groups)
+ * [Files](#files)
+ * [Lists and References](#lists-and-references)
+ * [Code snippets](#code-snippets)
+
 ### Functions
 
 How you should write a function documentation:
@@ -192,7 +199,7 @@ E.g.:
     * @li @ref Ann_Engine
     * @li @ref Variables
 
-### Code snippet
+### Code snippets
 
 May be done by two different ways: referencing samples or writing code:
 
