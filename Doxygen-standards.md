@@ -58,6 +58,18 @@ Fields can be documented inline (with /**< ... */)  or above (specially useful f
 
 Remember to keep a @brief with a very small description to be listed together with the struct / enum in any case. Otherwise everything only will be displayed on "Detailed Description" section, reducing documentation readability.
 
+**Apparently doxygen has a hard time handling opaque structs.**
+
+It seems to not even list them.
+So if you want to make sure documentation will be displayed, it's required to add a @struct command with struct name:
+
+    /**
+     * @struct sol_coap_packet
+     *
+     * @brief Opaque handler for a CoAP packet.
+     *
+     * [...]
+
 Inline:
 
     /**
