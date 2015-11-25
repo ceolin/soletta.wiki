@@ -8,6 +8,8 @@ https://www.stack.nl/~dimitri/doxygen/manual/commands.html
 
 Doxygen supports many ways to write docs, so we'll try to follow some standards for our project, exemplified below
 
+**Macros must be documented too**
+
 ### Functions
 
 How you should write a function documentation:
@@ -192,6 +194,10 @@ E.g.:
 
 ### Code snippet
 
+May be done by two different ways: referencing samples or writing code:
+
+Reference:
+
     * Choosing engines and creating variables is straight-forward after
     * [...]
     *
@@ -204,4 +210,13 @@ E.g.:
     *
     * @until }
 
+Writing code:
 
+    * Example to identify a request:
+    * @code
+    * struct sol_coap_packet *req = X;
+    * if (sol_coap_header_get_code(req) & SOL_COAP_REQUEST_MASK)
+    *     {
+    *         // do something
+    *     }
+    *@endcode
