@@ -8,14 +8,16 @@ https://www.stack.nl/~dimitri/doxygen/manual/commands.html
 
 Doxygen supports many ways to write docs, so we'll try to follow some standards for our project, exemplified below
 
-**Macros must be documented too**
-
  * [Functions](#functions)
  * [Structs and enums](#structs-and-enums)
  * [Groups](#groups)
  * [Files](#files)
  * [Lists and References](#lists-and-references)
  * [Code snippets](#code-snippets)
+
+**Macros must be documented too**
+
+If you're facing issues, check [Known Issues](#known-issues) sections with some workaround to avoid what it seems to be doxygen issues.
 
 ### Functions
 
@@ -239,3 +241,23 @@ Writing code:
     *         // do something
     *     }
     *@endcode
+
+### Known issues
+
+Apparently doxygen gets confused by our macros to set required use of result or nonnull args.
+
+For instance:
+
+    struct sol_http_client_connection *sol_http_client_request_with_interface(enum sol_http_method method,
+        const char *url, const struct sol_http_params *params,
+        const struct sol_http_request_interface *interface,
+        const void *data) SOL_ATTR_NONNULL(2, 4) SOL_ATTR_WARN_UNUSED_RESULT;
+
+will produce in documentation a variable struct sol_http_client_connection SOL_ATTR_WARN_UNUSED_RESULT
+
+Changing macros order seems to avoid this issue:
+
+    struct sol_http_client_connection *sol_http_client_request_with_interface(enum sol_http_method method,
+        const char *url, const struct sol_http_params *params,
+        const struct sol_http_request_interface *interface,
+        const void *data) SOL_ATTR_WARN_UNUSED_RESULT SOL_ATTR_NONNULL(2, 4);
