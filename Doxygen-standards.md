@@ -22,24 +22,26 @@ How you should write a function documentation:
  * Add @param for each parameter. On same cases may be useful to highlight values that can or cannot be passed, like NULL, etc
  * Finally, add a @return command if function isn't void. If memory must be freed for the user, you must tell her here. If other specific functions must be used too.
 
-      /**
-       * @brief Opens a given pin by its board label as general purpose input or output.
-       *
-       * This function only works when the board was successfully detected
-       * by Soletta and a corresponding
-       * pin multiplexer module was found.
-       *
-       * @note A pin defined by @a label should be opened just once, calling this function more than once
-       * for the same pin results in undefined behavior - per platform basis.
-       *
-       * @see sol_gpio_open_raw(), sol_gpio_close().
-       *
-       * @param label The pin to be opened.
-       * @param config Contains the pin configuration.
-       *
-       * @return A new @ref sol_gpio instance on success, @c NULL otherwise.
-       */
-      struct sol_gpio *sol_gpio_open_by_label(const char *label, const struct sol_gpio_config *config) SOL_ATTR_WARN_UNUSED_RESULT;
+E.g.:
+
+    /**
+     * @brief Opens a given pin by its board label as general purpose input or output.
+     *
+     * This function only works when the board was successfully detected
+     * by Soletta and a corresponding
+     * pin multiplexer module was found.
+     *
+     * @note A pin defined by @a label should be opened just once, calling this function more than once
+     * for the same pin results in undefined behavior - per platform basis.
+     *
+     * @see sol_gpio_open_raw(), sol_gpio_close().
+     *
+     * @param label The pin to be opened.
+     * @param config Contains the pin configuration.
+     *
+     * @return A new @ref sol_gpio instance on success, @c NULL otherwise.
+     */
+     struct sol_gpio *sol_gpio_open_by_label(const char *label, const struct sol_gpio_config *config) SOL_ATTR_WARN_UNUSED_RESULT;
 
 ### Structs and enums
 
