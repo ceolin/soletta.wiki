@@ -14,6 +14,7 @@ Doxygen supports many ways to write docs, so we'll try to follow some standards 
  * [Files](#files)
  * [Lists and References](#lists-and-references)
  * [Code snippets](#code-snippets)
+ * [Known Issues](#known-issues)
 
 **Macros must be documented too**
 
