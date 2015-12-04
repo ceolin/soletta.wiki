@@ -32,7 +32,7 @@ If you feel brave enough, install **libsoletta-dev** to get the development file
 
 We're hosting the RPM spec (https://github.com/solettaproject/soletta-packaging/tree/master/rpm) and working to get it upstream to Fedora repositories. Meanwhile you can get it from Koji:
 
- * https://koji.fedoraproject.org/koji/taskinfo?taskID=11598812
+ * http://koji.fedoraproject.org/koji/taskinfo?taskID=12055502
 
 # ClearLinux
 
