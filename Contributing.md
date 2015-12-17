@@ -63,7 +63,7 @@ For memory issues, a valgrind log could be pasted as well.
 <a name="code_style"></a>
 ## Coding Style
 
-We follow a style defined in 'uncrustify' [schema](https://github.com/solettaproject/soletta/blob/master/data/schemas/uncrustify.schema). It's all specified in there, but the summary is **similar to linux, but uses 4 spaces and no tabs**. One can **check the style** using our [tools/check-style.py](https://github.com/solettaproject/soletta/blob/master/tools/check-style.py). See [[GIT Hooks|Contributing#git-hooks]] below.
+We follow a style defined in a [uncrustify](http://uncrustify.sourceforge.net/) [schema](https://github.com/solettaproject/soletta/blob/master/data/schemas/uncrustify.schema). It's all specified in there, but the summary is **similar to Linux's style, but using 4 spaces and no tabs**. One should **check the style of commits or staging area changes** by using our [tools/check-style.py](https://github.com/solettaproject/soletta/blob/master/tools/check-style.py). See [[GIT Hooks|Contributing#git-hooks]] below.
 
 ## License
 
