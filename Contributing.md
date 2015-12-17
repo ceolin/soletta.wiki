@@ -10,18 +10,18 @@ Signed-off-by: Random J Developer <random@developer.example.org>
 ## Contributions flow
 
 To make contributions to Soletta you should:
-  1. fork the repository
-  2. make [commits](#commits) in series as shorter as possible - avoid adding a lot of unrelated patches in the same pull request. 
-  3. make a pull request for the selected branch. Pull request subject should be short and descriptive, issues linked to it should be in pull request message, not in commit messages.
-  4. wait a few days for reviews - if after a couple days you don't see any comments, please poke us by email / IRC. It shouldn't happen.
-  5. you need that at least one of the core devs agree code is good to be merged (+1), but depending on the pull request complexity, wait for more than one.
-  6. if no changes are required this pull request will be rebased on top of master branch, pushed and closed.
-  7. if changes are required:
-* make a new pull request with updated version on subject. E.g: Add GPIO support for RIOT [v2]
-* link previous pull request on this one, so people can see previous discussions
-* add a changelog between pull request versions in pull request message
-* close previous pull request to avoid people commenting in an outdated work
-* go back to step 4
+  1. Fork the repository.
+  2. Make [commits](#commits) in series as short as possible - avoid adding a lot of unrelated patches in the same pull request. 
+  3. Make a pull request for the selected branch. The pull request's subject should be short and descriptive, issues linked to it should be in its request message, not in the commit messages.
+  4. Wait a few days for reviews - if after a couple days you don't see any comments, please poke us by email / IRC. It shouldn't happen.
+  5. You need at least one of the core developers to agree that your code is good to be merged (+1), but depending on the pull request's complexity, wait for more than one acknowledgment.
+  6. If no changes to your proposed code are required, the pull request will be rebased on top of the master branch, pushed and closed by one of the core developers.
+  7. If changes are required:
+* Make a new pull request with an updated version on its subject, e.g "Add GPIO support for RIOT [v2]"
+* Link the previous pull request to this one (by GitHub's citation markup), so people can see previous discussions
+* Add a changelog between pull request versions in the pull request messages
+* Close previous pull requests when uploading new ones, to avoid people commenting in outdated work
+* Go back to step 4
 
 ## Commits
 
