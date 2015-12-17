@@ -25,10 +25,10 @@ To make contributions to Soletta you should:
 
 ## Commits
 
-Commits should be split by fix or featured added. Try to keep it as separated as possible, so if some of them are wrong they can be dropped and the others will be applied. Also it makes it easier to find eventual regressions later.
+Commits should be split by fix or featured added. Following that rule, try to keep commit series as granular as possible, so if some of them are wrong they can be dropped and the others will be applied. Also it makes it easier to find eventual regressions later.
 Code review is much easier in this case as well.
 
-Avoid coding styles changes in the same commits of real changes. Also only send coding style changes commits if it seems really necessary.
+Avoid coding styles changes in the same commits of real changes. Also only send coding style change commits if it seems really necessary -- we control code style quality by [helper tools](#coding style).
 
 Please invest some time on writing useful commit messages.
 The following template should be used
