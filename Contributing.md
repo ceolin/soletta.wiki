@@ -7,6 +7,59 @@ When submitting code to this project, please indicate that you certify you are a
 Signed-off-by: Random J Developer <random@developer.example.org>
 ```
 
+## Contributions flow
+
+To make contributions to Soletta you should:
+  1. fork the repository
+  2. make [commits](#commits) in series as shorter as possible - avoid adding a lot of unrelated patches in the same pull request. 
+  3. make a pull request for the selected branch. Pull request subject should be short and descriptive, issues linked to it should be in pull request message, not in commit messages.
+  4. wait a few days for reviews - if after a couple days you don't see any comments, please poke us by email / IRC. It shouldn't happen.
+  5. you need that at least one of the core devs agree code is good to be merged (+1), but depending on the pull request complexity, wait for more than one.
+  6. if no changes are required this pull request will be rebased on top of master branch, pushed and closed.
+  7. if changes are required:
+* make a new pull request with updated version on subject. E.g: Add GPIO support for RIOT [v2]
+* link previous pull request on this one, so people can see previous discussions
+* add a changelog between pull request versions in pull request message
+* close previous pull request to avoid people commenting in an outdated work
+* go back to step 4
+
+## Commits
+
+Commits should be split by fix or featured added. Try to keep it as separated as possible, so if some of them are wrong they can be dropped and the others will be applied. Also it makes it easier to find eventual regressions later.
+Code review is much easier in this case as well.
+
+Avoid coding styles changes in the same commits of real changes. Also only send coding style changes commits if it seems really necessary.
+
+Please invest some time on writing useful commit messages.
+The following template should be used
+
+    component: short description
+
+    more details paragraph 1
+
+    more details paragraph 2
+
+    Signed-off-by: Random J Developer <random@developer.example.org>
+
+Example:
+
+    common: add macro for static checking array size
+
+    In C there's a feature to improve the check of the array size being
+    passed to a function, by specifying 'static' before the array
+    size. However this feature is not supported on C++.
+
+    This patch wraps the usage into a macro to let the public headers to be
+    used in C++ programs.
+
+    Signed-off-by: Caio Marcelo de Oliveira Filho <caio.oliveira@intel.com>
+
+If it's a bug fix, please add enough information to make it possible to be reproduced.
+
+Logs or backtraces are welcome.
+
+For memory issues, a valgrind log could be pasted as well.
+
 ## Coding Style
 
 We follow a style defined in 'uncrustify' [schema](https://github.com/solettaproject/soletta/blob/master/data/schemas/uncrustify.schema). It's all specified in there, but the summary is **similar to linux, but uses 4 spaces and no tabs**. One can **check the style** using our [tools/check-style.py](https://github.com/solettaproject/soletta/blob/master/tools/check-style.py). See [[GIT Hooks|Contributing#git-hooks]] below.
