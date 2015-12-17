@@ -77,14 +77,15 @@ Significant changes should also list their author in [AUTHORS](https://github.co
 
 ## Test and Validate
 
-Before sending patches please run our tests:
+Before sending patches please run our tests (if you add any sample Soletta application in the patches, the last rule will exercise that):
 ```
     make check
     make check-fbp
     make check-fbp-bin
+    make samples
 ```
 
-If you did changes in C, please check your memory using Valgrind (to catch memory errors such as leaks and invalid access) and the overall coverage of your tests:
+If you did changes in C, please check your memory usage with Valgrind (to catch memory errors such as leaks and invalid access) and the overall coverage of your tests:
 ```
     make check-fbp-valgrind
     make coverage
