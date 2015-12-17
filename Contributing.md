@@ -28,7 +28,7 @@ To make contributions to Soletta you should:
 Commits should be split by fix or featured added. Following that rule, try to keep commit series as granular as possible, so if some of them are wrong they can be dropped and the others will be applied. Also it makes it easier to find eventual regressions later.
 Code review is much easier in this case as well.
 
-Avoid coding styles changes in the same commits of real changes. Also only send coding style change commits if it seems really necessary -- we control code style quality by [helper tools](#coding style).
+Avoid coding styles changes in the same commits of real changes. Also only send coding style change commits if it seems really necessary -- we control code style quality by [helper tools](#code_style).
 
 Please invest some time on writing useful commit messages.
 The following template should be used
@@ -60,6 +60,7 @@ Logs or backtraces are welcome.
 
 For memory issues, a valgrind log could be pasted as well.
 
+<a name="code_style"></a>
 ## Coding Style
 
 We follow a style defined in 'uncrustify' [schema](https://github.com/solettaproject/soletta/blob/master/data/schemas/uncrustify.schema). It's all specified in there, but the summary is **similar to linux, but uses 4 spaces and no tabs**. One can **check the style** using our [tools/check-style.py](https://github.com/solettaproject/soletta/blob/master/tools/check-style.py). See [[GIT Hooks|Contributing#git-hooks]] below.
