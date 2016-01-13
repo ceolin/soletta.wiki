@@ -4,7 +4,7 @@ Dependency | version | optional | comment
 chrpath    |         | yes      | If building without chrpath the user is supposed to adjust LD_LIBRARY_PATH or so to be able to run soletta binaries from build directory
 gcc        |>= 4.7   | no       |
 python     |>= 3.4   | no       |
-python-jsonschema | | no        |
+python3-jsonschema | | no        |
 
 
 ## Node types dependencies
