@@ -66,7 +66,7 @@ gen(test/boolean-generator:sequence="TT")
 gen OUT -> TICK temp(am2315/temperature:i2c_bus=0,i2c_slave=1)
 ```
 
-For more information on test nodes, refer to TODO.
+For more information on test nodes, refer to [[Testing with Soletta flows]].
 
 Say, now, we have more complicated loop schemes, as in:
 

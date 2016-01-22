@@ -3,6 +3,7 @@
 * [[Logic constructs on Soletta flows]]
 * [[Strings on Soletta flows]]
 * [[HTTP on Soletta flows]]
+* [[Testing with Soletta flows]]
 * [[Configuration File Naming and Search Paths]]
 
 # C Programming
