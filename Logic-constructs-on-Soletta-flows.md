@@ -49,6 +49,16 @@ comp_max OUT -> IN filter TRUE -> IN _(boolean/not) OUT -> ENABLED timer
 
 We also make use of a boolean filter, since we're only interested in the true packets coming from ``comp_max``, and we repeat the ``MAX_VAL`` constant again to feed the int/equal node. The boolean/not node is there to negate that true value boolean packet and thus disable the timer. Note that its name is ``_``, meaning that we wont make any further reference to it — it’s an anonymous node. If the loop was decreasing instead, we'd have the constant ``MIN_VAL`` replicated, and could rename this schema exchanging "max" to "min".
 
+We have to add that these constructs are useful when you got a bunch of repetitions to make. If you only new a couple of them, you could achieve that result by using fewer nodes. Consider the Soletta nodes that receive *ticks* as input. If in a test you only want to tick it, say, twice, a simple ``.fbp`` like follows would do:
+
+```
+tick_1(constant/empty)
+tick_2(constant/empty)
+temp(am2315/temperature:i2c_bus=0,i2c_slave=1)
+tick_1 OUT -> TICK temp
+tick_2 OUT -> TICK temp
+```
+
 Say, now, we have more complicated loop schemes, as in:
 
 ```
