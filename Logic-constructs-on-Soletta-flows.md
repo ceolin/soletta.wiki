@@ -59,6 +59,15 @@ tick_1 OUT -> TICK temp
 tick_2 OUT -> TICK temp
 ```
 
+As yet another way of achieving that, we have the *test generator* family of nodes, that produce pre-defined sequences of packages for you (for testing purposes mainly, thus the naming):
+
+```
+gen(test/boolean-generator:sequence="TT")
+gen OUT -> TICK temp(am2315/temperature:i2c_bus=0,i2c_slave=1)
+```
+
+For more information on test nodes, refer to TODO.
+
 Say, now, we have more complicated loop schemes, as in:
 
 ```
