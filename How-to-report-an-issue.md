@@ -30,6 +30,8 @@ If Soletta is:
 
 You should share:
 
+ * make verbose log:
+   * ` $ make V=1`
  * .config (it's created by kbuild and should be on root of build directory)
  * .config.log
  * strace log
