@@ -1,4 +1,4 @@
-# How to report an issue
+# How to start
 
 One of the ways to contribute to Soletta is reporting issues.
 
