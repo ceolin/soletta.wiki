@@ -21,6 +21,8 @@ Please inform if you are using one of our images, or if you built Soletta yourse
 
 We need to know what is the platform, OS, architecture of both host (machine you used to build Soletta) and target.
 
+Version of Soletta used is also required. Inform the top commit hash.
+
 ## Information needed for cases of build issues or modules not found
 
 If Soletta is:
