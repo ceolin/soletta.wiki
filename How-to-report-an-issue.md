@@ -30,7 +30,7 @@ If Soletta is:
   * or if it's failing to find one of its modules or node types - messages like:
     * WRN:sol-flow ./src/lib/flow/sol-flow-resolver-conffile.c:213 _resolver_conffile_get_module() Type='oic/server-light' not found.
 
-You should share:
+You should share (as a link to pastebin):
 
  * make verbose log:
    * ` $ make V=1`
