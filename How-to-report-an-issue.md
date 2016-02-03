@@ -15,6 +15,8 @@ Issues list can be found at:
 
 [List of issues](https://github.com/solettaproject/soletta/issues)
 
+If you're running flows from test-fbp or samples, please make sure you're using flows that matches your Soletta target version. We've seen many times people trying to run new samples on old Soletta version and reporting some node types can't be found (because they were added only on new versions).
+
 ## Information needed for any kind of issue
 
 If you are using one of our images, please inform the image name.
