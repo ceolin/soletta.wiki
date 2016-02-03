@@ -17,11 +17,12 @@ Issues list can be found at:
 
 ## Information needed for any kind of issue
 
-Please inform if you are using one of our images, or if you built Soletta yourself.
+If you are using one of our images, please inform the image name.
+If you built Soletta yourself, please inform the top commit hash and attach (as pastebin links), the following files:
+ * .config (it's created by kbuild and should be on root of build directory)
+ * config.log
 
 We need to know what is the platform, OS, architecture of both host (machine you used to build Soletta) and target.
-
-Version of Soletta used is also required. Inform the top commit hash.
 
 ## Information needed for cases of build issues or modules not found
 
@@ -34,8 +35,6 @@ You should share (as a link to pastebin):
 
  * make verbose log:
    * ` $ make V=1`
- * .config (it's created by kbuild and should be on root of build directory)
- * .config.log
  * strace log
 
 ## Information of issues on runtime
