@@ -57,7 +57,7 @@ You should share (as a link to pastebin):
  * If not using `sol-fbp-runner`, but a directly compiled code, you can get strace log with:
    * ` $ strace -ff ./my-program &> strace.log`
 
-In both cases, strace log will be stored on file `strace.log`.
+In both cases, strace log will be stored in file `strace.log`.
 
 ## Information needed for cases of segmentation fault
 
