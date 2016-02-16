@@ -38,6 +38,7 @@ You should share (as a link to pastebin):
  * make verbose log:
    * ` $ make V=1`
  * strace log
+   * ` $ strace -ff make &> strace.log`
 
 ## Information of issues on runtime
 
@@ -49,6 +50,14 @@ You should share (as a link to pastebin):
 
  * Share a Soletta log. You can generate it set log levels to the max:
    * `$ export SOL_LOG_LEVEL=5`
+
+ * You may also generate a strace log:
+   * ` $ strace -ff sol-fbp-runner test.fbp &> strace.log`
+
+ * If not using `sol-fbp-runner`, but a directly compiled code, you can get strace log with:
+   * ` $ strace -ff ./my-program &> strace.log`
+
+In both cases, strace log will be stored on file `strace.log`.
 
 ## Information needed for cases of segmentation fault
 
