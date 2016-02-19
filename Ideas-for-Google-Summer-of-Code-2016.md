@@ -161,7 +161,7 @@ for registering and manipulating local and remote services and characteristics.
 
 [3] https://www.zephyrproject.org/
 
-## sol-fbp-runner: Implement remote inspecting
+## sol-fbp-runner: Implement remote inspection
 
 **Mentors: Murilo Belluzzo**
 
