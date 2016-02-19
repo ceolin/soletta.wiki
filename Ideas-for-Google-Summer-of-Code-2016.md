@@ -46,6 +46,20 @@ Requirements:
 
 Long description (optional)
 
+## Implement Python metatype for Soletta
+
+**Mentors: Flavio Ceolin**
+
+**Difficulty: Medium**
+
+Allows Soletta node's type development using python. Soletta already supports the development of metatypes using javascript.
+
+Requirements:
+
+* Previously knowledge about Python is highly recommended. Don't need to be an expert, but should be comfortable with Python programming idioms. Also would be nice a general knowledge about mainloop.
+
+Long description (optional)
+
 ## Implement Go bindings for Soletta
 
 **Mentors: Bruno Dilly**
@@ -57,6 +71,20 @@ Short description of the idea (1 paragraph)
 Requirements:
 
 * Previously knowledge about Go is highly recommended. Don't need to be an expert, but should be comfortable with Go programming idioms. We don't want to end up with a C API on Go. 
+
+Long description (optional)
+
+## Implement Go metatype for Soletta
+
+**Mentors: Flavio Ceolin**
+
+**Difficulty: Medium**
+
+Allows Soletta node's type development using Go. Soletta already supports the development of metatypes using javascript.
+
+Requirements:
+
+* Previously knowledge about Go is highly recommended. Don't need to be an expert, but should be comfortable with Go programming idioms. Also would be nice a general knowledge about mainloop.
 
 Long description (optional)
 
@@ -72,4 +100,5 @@ Requirements:
 
 * Language: Good knowledge of C.
 * Cross compilation experience not required but desirable.
+
 
