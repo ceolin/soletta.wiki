@@ -173,7 +173,7 @@ the inspection output for the flow being executed as well the logging messages.
 Requirements:
 
 * C programming language experience;
-* Knowledge of networking programming, mostly TCP/IP;
+* Knowledge of networking programming;
 
 ## sol-joyn: Soletta API for AllJoyn
 
