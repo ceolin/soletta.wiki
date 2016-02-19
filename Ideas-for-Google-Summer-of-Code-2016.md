@@ -18,6 +18,8 @@
   * [sol-gatt: Implement GATT profile in Soletta](#sol-gatt-implement-gatt-profile-in-soletta)
   * [Soletta bare metal: Soletta port to QMSI](#soletta-bare-metal-soletta-port-to-qmsi)
 
+# Templates
+
 ## Idea Template (title)
 
 **Mentors: Bruno Dilly, Gustavo Lima ...**
