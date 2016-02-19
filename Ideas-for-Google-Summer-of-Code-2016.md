@@ -5,23 +5,23 @@
    * [For organization ideas to be written by Soletta devs](#idea-devs-template-title)
  * List of ideas
   * Communication protocols:
-   * [sol-lwm2m: Implement missing features](#sol-lwm2m-implement-missing-features)
-   * [sol-joyn: Soletta API for AllJoyn](#sol-joyn-soletta-api-for-alljoyn)
-   * [sol-gatt: Implement GATT profile in Soletta](#sol-gatt-implement-gatt-profile-in-soletta)
+    * [sol-lwm2m: Implement missing features](#sol-lwm2m-implement-missing-features)
+    * [sol-joyn: Soletta API for AllJoyn](#sol-joyn-soletta-api-for-alljoyn)
+    * [sol-gatt: Implement GATT profile in Soletta](#sol-gatt-implement-gatt-profile-in-soletta)
   * Porting
-   * [Port to ESP8266](#port-to-esp8266)
-   * [Soletta bare metal: Soletta port to QMSI](#soletta-bare-metal-soletta-port-to-qmsi)
-   * [Implement missing features on Contiki's port](#implement-missing-features-on-contikis-port)
-   * [Port Soletta to Brillo](#port-soletta-to-brillo)
+    * [Port to ESP8266](#port-to-esp8266)
+    * [Soletta bare metal: Soletta port to QMSI](#soletta-bare-metal-soletta-port-to-qmsi)
+    * [Implement missing features on Contiki's port](#implement-missing-features-on-contikis-port)
+    * [Port Soletta to Brillo](#port-soletta-to-brillo)
   * Editor
-   * [Implement auto-complete in Soletta Dev-App](#implement-auto-complete-in-soletta-dev-app)
+    * [Implement auto-complete in Soletta Dev-App](#implement-auto-complete-in-soletta-dev-app)
   * Tools
-   * [sol-fbp-runner: Implement remote inspection](#sol-fbp-runner-implement-remote-inspection)
+    * [sol-fbp-runner: Implement remote inspection](#sol-fbp-runner-implement-remote-inspection)
   * Bindings
-   * [Implement Python bindings for Soletta](#implement-python-bindings-for-soletta)
-   * [Implement Python metatype for Soletta](#implement-python-metatype-for-soletta)
-   * [Implement Go bindings for Soletta](#implement-go-bindings-for-soletta)
-   * [Implement Go metatype for Soletta](#implement-go-metatype-for-soletta)
+    * [Implement Python bindings for Soletta](#implement-python-bindings-for-soletta)
+    * [Implement Python metatype for Soletta](#implement-python-metatype-for-soletta)
+    * [Implement Go bindings for Soletta](#implement-go-bindings-for-soletta)
+    * [Implement Go metatype for Soletta](#implement-go-metatype-for-soletta)
 
 # Templates
 
