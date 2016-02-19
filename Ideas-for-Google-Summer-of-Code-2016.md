@@ -203,11 +203,13 @@ The LWM2M protocol is used to remotely control IoT devices, these include: Firmw
 Although Soletta already implements the LMWM2M server and the LWM2M client, Soletta implementation is lacking some main features, that are: a bootstrap server, message encryption and data access control.
 
 Expected Deliveries:
+
 * A LWM2M bootstrap server.
 * CoAP message encryption.
 * Data access control.
 
- Requirements:
+Requirements:
+
 * C programming language experience.
 * LWM2M knowledge is desirable.
 
