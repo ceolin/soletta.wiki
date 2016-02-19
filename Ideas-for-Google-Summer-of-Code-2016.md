@@ -174,3 +174,20 @@ Requirements:
 
 * C programming language experience;
 * Knowledge of networking programming, mostly TCP/IP;
+
+## sol-joyn: Soletta API for AllJoyn
+
+**Mentors: Vinicius Gomes**
+
+**Difficulty: Medium**
+
+AllSeen[1] is a notable protocol in the IoT market, AllJoyn is the
+implementation of the protocol, providing a unified way for discovering
+devices and services over multiple transports.
+
+Requirements:
+
+* C programming language experience;
+* Knowledge of networking programming;
+
+[1] https://allseenalliance.org/
