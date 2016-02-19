@@ -191,3 +191,24 @@ Requirements:
 * Knowledge of networking programming;
 
 [1] https://allseenalliance.org/
+
+## sol-lwm2m: Implement missing features.
+
+**Mentors: Guilherme Iscaro**
+
+**Difficulty: Medium**
+
+Soletta has its own implementation of the lightweight machine to machine (LWM2M) [1] protocol.
+The LWM2M protocol is used to remotely control IoT devices, these include: Firmware updates, status reporting and etc.
+Although Soletta already implements the LMWM2M server and the LWM2M client, Soletta implementation is lacking some main features, that are: a bootstrap server, message encryption and data access control.
+
+Expected Deliveries:
+* A LWM2M bootstrap server.
+* CoAP message encryption.
+* Data access control.
+
+ Requirements:
+* C programming language experience.
+* LWM2M knowledge is desirable.
+
+[1] http://technical.openmobilealliance.org/Technical/technical-information/release-program/current-releases/oma-lightweightm2m-v1-0
