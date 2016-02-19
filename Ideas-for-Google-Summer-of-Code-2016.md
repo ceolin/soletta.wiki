@@ -214,3 +214,39 @@ Requirements:
 * LWM2M knowledge is desirable.
 
 [1] http://technical.openmobilealliance.org/Technical/technical-information/release-program/current-releases/oma-lightweightm2m-v1-0
+
+
+## Soletta bare metal: Soletta port to QMSI
+
+**Mentors: Vinicius Gomes, Andre Guedes**
+
+**Difficulty: Extra hard**
+
+Soletta is a library to offer developers a framework for making IoT
+products with which they can easily write software for diverse devices,
+providing a high level API which users can use to target many different
+platforms, among these: PID1 processes on barebones Linux kernel (known
+as micro-Linux), Riot-OS, Contiki and Zephyr. But what if we don’t even
+need the services provided by the OS?
+
+For the Intel Quark Microcontrollers family, Intel has open-sourced QMSI[1]
+(Quark Microcontroller Software Interface), which provides a consistent
+API for interfacing with peripherals and such, giving total control of
+the platform to developers. All this control implies extra care when
+writing softwares, that should be employed in every software written.
+
+Soletta aim is clear, it's a framework for building devices. What's a
+better way than to build devices using a consistent and high level
+interface and have the generated code run comfortably on the smallest
+Quark Microcontroller? The increased growth of the IoT market is putting
+even more pressure in development time, so that extra care when
+development applications with full control of the hardware is better
+employed when it can be re-used, Soletta fills this niche nicely.
+
+Requirements:
+
+* C programming language experience;
+* Low level programming experience;
+
+[1] http://github.com/01org/qmsi
+
