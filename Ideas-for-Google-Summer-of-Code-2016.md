@@ -34,7 +34,7 @@ Long description (optional)
 
 ## Implement Python bindings for Soletta
 
-**Mentors: Bruno Dilly, Gustavo Barbieri**
+**Mentors: Bruno Dilly, Gustavo Barbieri, Rodrigo Chiossi**
 
 **Difficulty: [Medium]**
 
