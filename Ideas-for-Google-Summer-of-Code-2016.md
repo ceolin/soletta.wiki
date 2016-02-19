@@ -1,3 +1,8 @@
+# Templates
+
+ * [For new ideas to be sent by students](#idea-template-title)
+ * [For organization ideas to be written by Soletta devs](#idea-devs-template-title)
+
 ## Idea Template (title)
 
 **Mentors: Bruno Dilly, Gustavo Lima ...**
@@ -14,6 +19,24 @@ Requirements:
 * [Basic|Heavy] understanding of something
 
 Long description (optional)
+
+## Idea Devs Template (title)
+
+**Mentors: Bruno Dilly, Gustavo Lima ...**
+
+**Difficulty: [Easy|Medium|Hard]**
+
+Short description of the idea (1 paragraph)
+
+Requirements:
+
+* Language
+* Protocol
+* Technology
+* [Basic|Heavy] understanding of something
+
+Long description (optional)
+
 
 ## Port Soletta to Brillo
 
