@@ -27,20 +27,9 @@
 
 ## Idea Template (title)
 
-**Mentors: Bruno Dilly, Gustavo Lima ...**
+**Mentors: Bruno Dilly, Gustavo Lima (who you talked to, if anybody)**
 
-**Difficulty: [Easy|Medium|Hard]**
-
-Short description of the idea (1 paragraph)
-
-Requirements:
-
-* Language
-* Protocol
-* Technology
-* [Basic|Heavy] understanding of something
-
-Long description (optional)
+Description
 
 ## Idea Devs Template (title)
 
@@ -48,7 +37,7 @@ Long description (optional)
 
 **Difficulty: [Easy|Medium|Hard]**
 
-Short description of the idea (1 paragraph)
+Short description of the idea (1-3 paragraphs)
 
 Requirements:
 
