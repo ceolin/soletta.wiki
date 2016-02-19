@@ -116,7 +116,7 @@ Requirements:
 
 ## sol-gatt: Implement GATT profile in Soletta
 
-**Mentors: Vinicius Costa Gomes**
+**Mentors: Vinicius Gomes, Andre Guedes**
 
 **Difficulty: Medium**
 
