@@ -45,3 +45,17 @@ Requirements:
 * Previously knowledge about Python is highly recommended. Don't need to be an expert, but should be comfortable with Python programming idioms. We don't want to end up with a C API on Python. 
 
 Long description (optional)
+
+## Implement Go bindings for Soletta
+
+**Mentors: Bruno Dilly**
+
+**Difficulty: [Medium]**
+
+Short description of the idea (1 paragraph)
+
+Requirements:
+
+* Previously knowledge about Go is highly recommended. Don't need to be an expert, but should be comfortable with Go programming idioms. We don't want to end up with a C API on Go. 
+
+Long description (optional)
