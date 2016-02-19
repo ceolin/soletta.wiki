@@ -94,7 +94,7 @@ Long description (optional)
 
 **Difficulty: Medium**
 
-Port Soletta to run on cheap ESP8266 modules.  It's already possible to run a Lua runtime on them, so it must be possible to run Soletta as well.  Modules can be obtained from online stores for about $3 with S&H included, which makes it a very desirable target.  (I can send over one of those boards to the student, directly from the distributor.)
+Port Soletta to run on cheap ESP8266 modules.  It's already possible to run a Lua runtime on them, so it must be possible to run Soletta as well.  Modules can be obtained from online stores for about $3 with S&H included, which makes it a very desirable target.
 
 Requirements:
 
