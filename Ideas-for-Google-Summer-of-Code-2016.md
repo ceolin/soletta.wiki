@@ -117,3 +117,47 @@ The auto-complete should have the same behavior as the majority IDE. It will ope
 Requirements:
 
 * Language: Knowledge in Javascript. Experience with NodeJS, AngularJS or Jquery would be good
+
+## Implement missing features on Contiki's port
+
+**Mentors: Flavio Ceolin, Ivan Briano**
+ 
+**Difficulty: Medium**
+
+Soletta already has a basic port for Contiki, it means build integration, mainloop and basic IO (only GPIO). It's missing network support and others IO, such as, I2C and SPI.
+
+Requirements:
+ 
+* Language: Good knowledge of C.
+* Cross compilation experience not required but desirable. 
+ 
+## sol-gatt: Implement GATT profile in Soletta
+
+**Mentors: Vinicius Gomes, Andre Guedes**
+
+**Difficulty: Medium**
+
+In Bluetooth Smart (also known as Bluetooth Low Energy) the most
+interoperable way of communicating with devices is using the GATT
+protocol. GATT provides a low overhead protocol, with high level
+concepts (services, characteristics, decriptors) ideal for low power
+devices, which may be coin cell battery operated.
+
+The Bluetooth Special Interest Group (SIG) already defines many
+protocols implemented on top of GATT for many common applications[2].
+
+`sol-gatt` will provide a high-level API (initially for Zephyr[3] and Linux)
+for registering and manipulating local and remote services and characteristics.
+
+ Requirements:
+ 
+* C programming language experience;
+* Knowledge of networking programming, Bluetooth technology has many
+  analogs with TCP/IP/Ethernet;
+
+[1] https://learn.adafruit.com/introduction-to-bluetooth-low-energy/gatt
+
+[2] https://www.bluetooth.com/specifications/adopted-specifications
+
+[3] https://www.zephyrproject.org/
+
