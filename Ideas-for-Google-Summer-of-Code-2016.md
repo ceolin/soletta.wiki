@@ -101,4 +101,16 @@ Requirements:
 * Language: Good knowledge of C.
 * Cross compilation experience not required but desirable.
 
+## Implement missing features on Contiki's port
+
+**Mentors: Flavio Ceolin, Ivan Briano**
+
+**Difficulty: Medium**
+
+Soletta already has a basic port for Contiki, it means build integration, mainloop and basic IO (only GPIO). It's missing network support and others IO, such as, I2C and SPI.
+
+Requirements:
+
+* Language: Good knowledge of C.
+* Cross compilation experience not required but desirable.
 
