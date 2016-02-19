@@ -19,7 +19,7 @@ Long description (optional)
 
 **Mentors: Bruno Dilly**
 
-**Difficulty: [Medium]**
+**Difficulty: Medium**
 
 Short description of the idea (1 paragraph)
 
@@ -36,7 +36,7 @@ Long description (optional)
 
 **Mentors: Bruno Dilly, Gustavo Barbieri, Rodrigo Chiossi**
 
-**Difficulty: [Medium]**
+**Difficulty: Medium**
 
 Short description of the idea (1 paragraph)
 
@@ -50,7 +50,7 @@ Long description (optional)
 
 **Mentors: Bruno Dilly**
 
-**Difficulty: [Medium]**
+**Difficulty: Medium**
 
 Short description of the idea (1 paragraph)
 
