@@ -1,7 +1,22 @@
-# Templates
+# GSoC Ideas
 
- * [For new ideas to be sent by students](#idea-template-title)
- * [For organization ideas to be written by Soletta devs](#idea-devs-template-title)
+ * Templates
+   * [For new ideas to be sent by students](#idea-template-title)
+   * [For organization ideas to be written by Soletta devs](#idea-devs-template-title)
+ * List of ideas
+  * [Port Soletta to Brillo](#port-soletta-to-brillo)
+  * [Implement Python bindings for Soletta](#implement-python-bindings-for-soletta)
+  * [Implement Python metatype for Soletta](#implement-python-metatype-for-soletta)
+  * [Implement Go bindings for Soletta](#implement-go-bindings-for-soletta)
+  * [Implement Go metatype for Soletta](#implement-go-metatype-for-soletta)
+  * [Port to ESP8266](#port-to-esp8266)
+  * [Implement auto-complete in Soletta Dev-App](#implement-auto-complete-in-soletta-dev-app)
+  * [Implement missing features on Contiki's port](#implement-missing-features-on-contikis-port)
+  * [sol-fbp-runner: Implement remote inspection](#sol-fbp-runner-implement-remote-inspection)
+  * [sol-lwm2m: Implement missing features](#sol-lwm2m-implement-missing-features)
+  * [sol-joyn: Soletta API for AllJoyn](#sol-joyn-soletta-api-for-alljoyn)
+  * [sol-gatt: Implement GATT profile in Soletta](#sol-gatt-implement-gatt-profile-in-soletta)
+  * [Soletta bare metal: Soletta port to QMSI](#soletta-bare-metal-soletta-port-to-qmsi)
 
 ## Idea Template (title)
 
@@ -37,21 +52,7 @@ Requirements:
 
 Long description (optional)
 
-# List of Ideas
-
- * [Port Soletta to Brillo](#port-soletta-to-brillo)
- * [Implement Python bindings for Soletta](#implement-python-bindings-for-soletta)
- * [Implement Python metatype for Soletta](#implement-python-metatype-for-soletta)
- * [Implement Go bindings for Soletta](#implement-go-bindings-for-soletta)
- * [Implement Go metatype for Soletta](#implement-go-metatype-for-soletta)
- * [Port to ESP8266](#port-to-esp8266)
- * [Implement auto-complete in Soletta Dev-App](#implement-auto-complete-in-soletta-dev-app)
- * [Implement missing features on Contiki's port](#implement-missing-features-on-contikis-port)
- * [sol-fbp-runner: Implement remote inspection](#sol-fbp-runner-implement-remote-inspection)
- * [sol-lwm2m: Implement missing features](#sol-lwm2m-implement-missing-features)
- * [sol-joyn: Soletta API for AllJoyn](#sol-joyn-soletta-api-for-alljoyn)
- * [sol-gatt: Implement GATT profile in Soletta](#sol-gatt-implement-gatt-profile-in-soletta)
- * [Soletta bare metal: Soletta port to QMSI](#soletta-bare-metal-soletta-port-to-qmsi)
+# Ideas
 
 ## Port Soletta to Brillo
 
