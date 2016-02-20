@@ -8,6 +8,7 @@
     * [sol-lwm2m: Implement missing features](#sol-lwm2m-implement-missing-features)
     * [sol-joyn: Soletta API for AllJoyn](#sol-joyn-soletta-api-for-alljoyn)
     * [sol-gatt: Implement GATT profile in Soletta](#sol-gatt-implement-gatt-profile-in-soletta)
+    * [Firmata protocol node types](#firmata-protocol-node-types)
   * Porting
     * [Port to ESP8266](#port-to-esp8266)
     * [Soletta bare metal: Soletta port to QMSI](#soletta-bare-metal-soletta-port-to-qmsi)
@@ -250,6 +251,14 @@ Requirements:
 
 [1] http://technical.openmobilealliance.org/Technical/technical-information/release-program/current-releases/oma-lightweightm2m-v1-0
 
+## Firmata protocol node types
+
+**Mentor: Leandro Pereira**
+
+**Difficulty: Medium**
+> Firmata is a protocol for communicating with microcontrollers from software on a computer (or smartphone/tablet, etc). The protocol can be implemented in firmware on any microcontroller architecture as well as software on any computer software package (see list of client libraries below).
+
+This task would make it possible to have Firmata node types available to Soletta's Flow Based Programming engine. Full documentation and links to implementations are available [here](https://github.com/firmata/protocol).
 
 ## Soletta bare metal: Soletta port to QMSI
 
