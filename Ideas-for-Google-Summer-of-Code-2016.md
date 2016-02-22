@@ -258,7 +258,7 @@ Requirements:
 **Difficulty: Easy**
 > Firmata is a protocol for communicating with microcontrollers from software on a computer (or smartphone/tablet, etc). The protocol can be implemented in firmware on any microcontroller architecture as well as software on any computer software package (see list of client libraries below).
 
-This task would make it possible to have Firmata node types available to Soletta's Flow Based Programming engine. Full documentation and links to implementations are available [here](https://github.com/firmata/protocol).
+This task would make it possible to have Firmata node types available to Soletta's Flow Based Programming engine, both to allow Soletta to control other devices, and to be controlled by other devices. Full documentation and links to implementations are available [here](https://github.com/firmata/protocol).
 
 Requirements:
 * Ability to program in C
