@@ -11,7 +11,7 @@ Signed-off-by: Random J Developer <random@developer.example.org>
 
 To make contributions to Soletta you should:
   1. Fork the repository.
-  2. Make [commits](#commits) in series as short as possible - avoid adding a lot of unrelated patches in the same pull request. 
+  2. Make [commits](#commits) in series as short as possible - avoid adding a lot of unrelated patches in the same pull request.
   3. Make a pull request for the selected branch. The pull request's subject should be short and descriptive, issues linked to it should be in its request message, not in the commit messages.
   4. Wait a few days for reviews - if after a couple days you don't see any comments, please poke us by email / IRC. It shouldn't happen.
   5. You need at least one of the core developers to agree that your code is good to be merged (+1), but depending on the pull request's complexity, wait for more than one acknowledgment.
@@ -65,6 +65,33 @@ If it's a bug fix, please add enough information to make it possible to be repro
 Logs or backtraces are welcome.
 
 For memory issues, a valgrind log could be pasted as well.
+
+<a name="submodules"></a>
+## Updates on submodules
+
+Soletta's submodules, whenever need to be moved forward (or changed
+anyhow) from the point they were at a given time, have to have that
+signaled to downstream users by means of a special flow. Moving them
+forward can be achieved with following command, for example:
+
+```
+git submodule update --remote
+```
+
+After the desired changes in the submodule in question, `git diff`
+should be showing you something like:
+
+```
+diff --git a/src/thirdparty/tinycbor b/src/thirdparty/tinycbor
+index f0791a2..b80318a 160000
+--- a/src/thirdparty/tinycbor
++++ b/src/thirdparty/tinycbor
+@@ -1 +1 @@
+-Subproject commit f0791a2a12599c82e9b65f2923eb1cdd6c141e5d
++Subproject commit b80318ab0640efa98147836380c7937a59dc327d
+```
+
+Get those changes in a commit and submit them.
 
 <a name="code_style"></a>
 ## Coding Style
