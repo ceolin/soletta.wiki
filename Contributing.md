@@ -27,6 +27,7 @@ To make contributions to Soletta you should:
 * git fetch origin
 * git rebase origin/master
 * git push origin HEAD:master
+  9. Close the PR after it was integrated and pushed commenting it was done.
 
 ## Commits
 
