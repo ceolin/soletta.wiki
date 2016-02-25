@@ -22,7 +22,7 @@ To make contributions to Soletta you should:
 * Add a changelog between pull request versions in the pull request messages
 * Close previous pull requests when uploading new ones, to avoid people commenting in outdated work
 * Go back to step 4
-  8. When PR is good and you can't push changes to master, you're done. Somebody that has access we'll do it. If you can push changes to master, first fetch last changes and rebase your branch on top of master branch. Then push it directly to the repository. No merges:
+  8. When PR is good and you can't push changes to master, you're done. Somebody that has access will do it. If you can push changes to master, first fetch last changes and rebase your branch on top of master branch. Then push it directly to the repository. No merges:
 * git checkout reviewed_branch
 * git fetch origin
 * git rebase origin/master
