@@ -1,7 +1,11 @@
 # GSoC Ideas
 
+If you're student and would like to propose a project for Soletta Project Organization on [GSoC](https://developers.google.com/open-source/gsoc) program please read this page carefully.
+
+Please use the [proposal template](#idea-template-title) when submitting. We suggest to [talk to us](https://github.com/solettaproject/soletta/wiki#community) before your final submission so potential mentors could help you to improve them.
+
  * Templates
-   * [For new ideas to be sent by students](#idea-template-title)
+   * [For students proposals](#idea-template-title)
    * [For organization ideas to be written by Soletta devs](#idea-devs-template-title)
  * List of ideas
   * Communication protocols:
@@ -30,9 +34,13 @@
 
 ## Idea Template (title)
 
-**Mentors: Bruno Dilly, Gustavo Lima (who you talked to, if anybody)**
+Students, when submitting proposal, please try to provide the following items:
 
-Description
+  * Proposal Description - explain what do you want to do and reasons you believe it may beneficial for Soletta Project, for the open source community or even for IoT developers (Soletta users).
+  * Project deliverables - please be to the point. A list of items is enough. It should be accomplished on Google Summer of Code timeline (about 3 months). So be conservative, even experienced engineers often underestimate tasks. If you want to set stretch goals with extra deliverables that you're not promising to deliver, but eventually you'll do if you have time (and that won't be considered for approval purposes).
+  * Implementation - on this section you may provide all technical details you have on mind. You should mention tools you intend to use (if any), development approaches. Make us feel confident you have a clear vision of how you are going to execute your proposal.
+  * Timeline - very important sections. Set some milestones for your deliverables here. Despite there are only to mandatory milestone (the mid-term and final evaluations), it's much better for you and your mentor if you is able to break your task on smaller parts. So if you start to get behind the schedule we can't help you to get back to trails before it's too late.
+  * About me - brief description of your educational and technical background. What are you studying? Which areas do you like? Are you contributing to other projects? Were you a GSoC student in the past? Any evidences that may show you're able to complete your job and that you're the best to do it counts here. Also please add contact information. IRC nick, email, IM.
 
 ## Idea Devs Template (title)
 
