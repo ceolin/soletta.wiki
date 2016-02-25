@@ -57,16 +57,20 @@ Long description (optional)
 
 **Difficulty: Medium**
 
-Short description of the idea (1 paragraph)
+Soletta supports many OSes:
+ * Linux
+ * Zephyr
+ * RIOT
+ * Contiki
+
+Idea here is to do the same on top of Brillo, making sure Soletta subsystems are properly coupled with Brillo stacks. For example, Soletta provides an API to trigger and report updates, that would need a specific implementation for Brillo update core system.
+
+The first step on this task would be to go through Soletta components and evaluate which requires specific implementations for Brillo and which can go with regular Linux implementations.
+
+Please get familiarized with Soletta's [porting guide](https://github.com/solettaproject/soletta/wiki/Porting) before writing a proposal for this idea.
 
 Requirements:
-
-* Language
-* Protocol
-* Technology
-* [Basic|Heavy] understanding of something
-
-Long description (optional)
+ * Knowing C is mandatory
 
 ## Implement Python bindings for Soletta
 
@@ -74,11 +78,17 @@ Long description (optional)
 
 **Difficulty: Medium**
 
-Short description of the idea (1 paragraph)
+Create Python bindings for Soletta.
+
+Soletta provide C API covering many aspects required by an IoT product.
+It has API to deal with mainloops, I/O, network, crypto, some parsers, and sure, to deal with flows (see [flow-based-programming](https://github.com/solettaproject/soletta#flow-based-programming)).
+
+But many of these areas are covered by well established Python modules. So first thing to do is identify which Soletta modules should be provided. Maybe making it possible to deal with flows and I/O is enough.
+
+Some tools can be used to help on this task, like SWIG. But a common pitfall when writing language bindings is to end up with a C API written on other language. So Python types and idioms must be taken on consideration. Soletta's Python API need to properly feel like a Python API, so Python coders will feel comfortable writing code on it.
 
 Requirements:
-
-* Previously knowledge about Python is highly recommended. Don't need to be an expert, but should be comfortable with Python programming idioms. We don't want to end up with a C API on Python. 
+ * Previously knowledge about Python is highly recommended. Don't need to be an expert, but should be comfortable with Python programming idioms.
 
 Long description (optional)
 
@@ -102,7 +112,8 @@ Long description (optional)
 
 **Difficulty: Medium**
 
-Short description of the idea (1 paragraph)
+Write [Go](https://golang.org) bindings for Soletta.
+Please see [Python bindings idea](#implement-python-bindings-for-soletta), it's pretty much the same thing and I don't want to repeat myself.
 
 Requirements:
 
