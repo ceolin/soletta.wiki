@@ -24,8 +24,8 @@ To make contributions to Soletta you should:
 * Go back to step 4
 
   8. When the PR is good to be integrated, there are two possibilities:
-1. the author is a Soletta commiter
-2. the author does not have Soletta commit rights
+  1. the author is a Soletta commiter
+  2. the author does not have Soletta commit rights
 
   If you're in case 2, just wait until a commiter integrates your patch.
   If you're in case 1 and will merge a PR, you **may never, ever, hit
@@ -36,10 +36,10 @@ To make contributions to Soletta you should:
   PR before. The commands for commiter to integrate a PR will then be as
   follows:
 
-* git checkout reviewed_branch
-* git fetch origin
-* git rebase origin/master
-* git push origin HEAD:master
+  * git checkout reviewed_branch
+  * git fetch origin
+  * git rebase origin/master
+  * git push origin HEAD:master
 
   9. Close the PR after it was integrated and pushed, commenting it
   was done in the PR's web page. Alternatively you may use "Closes
