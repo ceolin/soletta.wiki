@@ -42,7 +42,36 @@ Students, when submitting proposal, please try to provide the following items:
   * Timeline - very important sections. Set some milestones for your deliverables here. Despite there are only to mandatory milestone (the mid-term and final evaluations), it's much better for you and your mentor if you is able to break your task on smaller parts. So if you start to get behind the schedule we can't help you to get back to trails before it's too late.
   * About me - brief description of your educational and technical background. What are you studying? Which areas do you like? Are you contributing to other projects? Were you a GSoC student in the past? Any evidences that may show you're able to complete your job and that you're the best to do it counts here. Also please add contact information. IRC nick, email, IM.
 
+### Example of deliverables and timeline: Python bindings
+
+Let's say you've read the ideas list and really liked the idea of creating Python bindings for Soletta.
+
+Let's suppose you love to code in Python, you like to hack around with makers boards, but you never head about Soletta framework before - that's fine, it's a new technology.
+
+You could write something in the lines of (just ideas - we expect you to elaborate on that):
+
+ * Deliverables - tangible stuff:
+   * List of Soletta subsystems that are provided by well established Python modules. Since they're provided already, there is no need to expose them. Some Soletta's core API won't be there for sure, like the flow and I/O systems - it could be also done as part of the proposal or community bonding period ;)
+   * Specification of Soletta's Python API - how should look like. [Node.js specification](https://github.com/solettaproject/soletta/blob/master/doc/js-spec/README.md) may be used as reference.
+   * mainloop integration
+   * I/O module work in progress branch with a sample using GPIO
+   * full working I/O module
+   * flow wrappers
+ * Stretch goals:
+   * module for OIC communication protocol
+ * Timeline (please set specific dates instead of weeks after program beginning and check ):
+   * modules list - 10 May
+   * API Spec - 30 May
+   * mainloop - 15 June
+   * mid term evaluation - 27 June
+   * I/O wip - 30 June
+   * I/O full - 15 July
+   * flow wrappers - 10 August
+
+
 ## Idea Devs Template (title)
+
+This template should be used by Soletta developers adding ideas in this page.
 
 **Mentors: Bruno Dilly, Gustavo Lima ...**
 
