@@ -23,6 +23,8 @@
     * [Implement Python metatype for Soletta](#implement-python-metatype-for-soletta)
     * [Implement Go bindings for Soletta](#implement-go-bindings-for-soletta)
     * [Implement Go metatype for Soletta](#implement-go-metatype-for-soletta)
+  * Others
+    * [Add support to machine learning services](#add-support-to-machine-learning-services)
 
 # Templates
 
@@ -309,3 +311,17 @@ Requirements:
 
 [1] http://github.com/01org/qmsi
 
+## Add support to machine learning services
+
+**Mentors: Bruno Dilly, Guilherme Iscaro, Otavio Pontes**
+
+**Difficulty: Easy**
+
+On [Soletta Machine Learning](https://github.com/solettaproject/soletta/wiki/Soletta-Machine-Learning) there are backends for neural network and fuzzy logic based algorithms to be run on client side.
+
+It's nice for some product architectures, when you don't want to go to a cloud to perform machine learning processing. But in many cases, it's complete ok, and even wanted that the data goes to a cloud and get processed there, specially because some IoT products will run on very constrained hardware.
+
+So this idea consist to add one or more backends for machine learning services, like [Amazon Machine Learning](https://aws.amazon.com/machine-learning/) or [Microsoft Azure](https://azure.microsoft.com/en-us/).
+
+Requirements:
+ * Machine Learning knowledge isn't mandatory, but may help to speed up things.
