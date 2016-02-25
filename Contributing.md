@@ -141,6 +141,11 @@ If you did changes in C, please check your memory usage with Valgrind (to catch 
     make coverage
 ```
 
+By taking these steps, you're most likely to get the
+[CI tool's](https://github.com/solettaproject/soletta/wiki/CI-and-QA)
+approval or your pull request. Without the bot being green, it's
+impossible anyone will accept your patch.
+
 ## GIT Hooks
 
 We recommend contributors set a pre-commit GIT hook to check before sending patches:
