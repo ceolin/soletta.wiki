@@ -22,12 +22,29 @@ To make contributions to Soletta you should:
 * Add a changelog between pull request versions in the pull request messages
 * Close previous pull requests when uploading new ones, to avoid people commenting in outdated work
 * Go back to step 4
-  8. When PR is good and you can't push changes to master, you're done. Somebody that has access will do it. If you can push changes to master, first fetch last changes and rebase your branch on top of master branch. Then push it directly to the repository. No merges:
+
+  8. When the PR is good to be integrated, there are two possibilities:
+1. the author is a Soletta commiter
+2. the author does not have Soletta commit rights
+
+If you're in case 2, just wait until a commiter integrates your patch.
+If you're in case 1 and will merge a PR, you **may never, ever, hit
+Github's merge button** to achieve that. Instead, rebase the PR onto
+current master branch, then push the changes directly to the master
+branch (via command line). The master branch is so that it only
+accepts fast-forwards, so it will complain if you did not rebase the
+PR before. The commands for commiter to integrate a PR will then be as
+follows:
+
 * git checkout reviewed_branch
 * git fetch origin
 * git rebase origin/master
 * git push origin HEAD:master
-  9. Close the PR after it was integrated and pushed commenting it was done.
+
+  9. Close the PR after it was integrated and pushed, commenting it
+was done in the PR's web page. Alternatively you may use "Closes
+gh-<number-of-PR>" in the top commit's message, so that Github will
+automatically close the PR when it lands upstream.
 
 ## Commits
 
