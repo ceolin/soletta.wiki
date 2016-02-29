@@ -357,13 +357,13 @@ Requirements:
 **Difficulty: Easy**
 
 Soletta already supports OAuth 1 authentication (it's got an
-[oauth/v1 node](http://solettaproject.github.io/docs/nodetypes/#category_45)),
+[`oauth/v1 node`](http://solettaproject.github.io/docs/nodetypes/#category_45)),
 and using that infrastructure, the
 [twitter node](http://solettaproject.github.io/docs/nodetypes/#category_31).
-We lack, though, an Facebook node with the same functionality, i.e. to
+We lack, though, a Facebook node with the same functionality, i.e. to
 post and get timeline entries. The get there, we'd have to add to
 Soletta **OAuth 2** infrastructure. The task consists of exposing such
-infrastructure as an oauth/v2 node as well, and then coding the
+infrastructure as an `oauth/v2` node as well, and then coding the
 facebook node.
 
 Soletta also has a
