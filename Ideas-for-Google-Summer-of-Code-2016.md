@@ -368,7 +368,7 @@ facebook node.
 
 Soletta also has a
 [thingspeak node](http://solettaproject.github.io/docs/nodetypes/#category_4),
-that implementing the [ThingSpeak](https://thingspeak.com/) open data
+that implements the [ThingSpeak](https://thingspeak.com/) open data
 platform API. With this task, the student would also implement a
 [dweet.io node](https://dweet.io/), which is a similar API.
 
