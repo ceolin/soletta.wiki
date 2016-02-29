@@ -27,6 +27,8 @@ Please use the [proposal template](#idea-template-title) when submitting. We sug
     * [Implement Python metatype for Soletta](#implement-python-metatype-for-soletta)
     * [Implement Go bindings for Soletta](#implement-go-bindings-for-soletta)
     * [Implement Go metatype for Soletta](#implement-go-metatype-for-soletta)
+  * Nodes
+    * [Write a suite of missing communication nodes](#write-a-suite-of-missing-communication-nodes)
   * Others
     * [Add support to machine learning services](#add-support-to-machine-learning-services)
 
@@ -347,6 +349,35 @@ Requirements:
 * Low level programming experience;
 
 [1] http://github.com/01org/qmsi
+
+## Write a suite of missing communication nodes
+
+**Mentors: Gustavo Lima Chaves**
+
+**Difficulty: Easy**
+
+Soletta already supports OAuth 1 authentication (it's got an
+[oauth/v1 node](http://solettaproject.github.io/docs/nodetypes/#category_45)),
+and using that infrastructure, the
+[twitter node](http://solettaproject.github.io/docs/nodetypes/#category_31).
+We lack, though, an Facebook node with the same functionality, i.e. to
+post and get timeline entries. The get there, we'd have to add to
+Soletta **OAuth 2** infrastructure. The task consists of exposing such
+infrastructure as an oauth/v2 node as well, and then coding the
+facebook node.
+
+Soletta also has a
+[thingspeak node](http://solettaproject.github.io/docs/nodetypes/#category_4),
+that implementing the [ThingSpeak](https://thingspeak.com/) open data
+platform API. With this task, the student would also implement a
+[dweet.io node](https://dweet.io/), which is a similar API.
+
+With these 3 tasks (oauth 2, facebook and dweet nodes), Soletta would
+come one more step closer to completeness with regard to
+communications nodes.
+
+Requirements:
+ * Knowing C is mandatory
 
 ## Add support to machine learning services
 
