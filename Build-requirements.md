@@ -5,8 +5,8 @@ chrpath    |         | yes      | If building without chrpath the user is suppos
 gcc        |>= 4.7   | no       |
 python     |>= 3.4   | no       |
 python3-jsonschema | | no        |
-libncurses5-dev | >= 5.9 | yes | If building with make menuconfig
-libncursesw5-dev | >= 5.9 | yes | If building with make menuconfig
+libncurses5-dev | | yes | If building with make menuconfig
+libncursesw5-dev | | yes | If building with make menuconfig
 
 
 ## Node types dependencies
