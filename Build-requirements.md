@@ -5,9 +5,10 @@ chrpath    |         | yes      | If building without chrpath the user is suppos
 gcc        |>= 4.7   | no       |
 python     |>= 3.4   | no       |
 python3-jsonschema | | no        |
-libncurses5-dev | | yes | If building with make menuconfig
-libncursesw5-dev | | yes | If building with make menuconfig
-
+libncurses5-dev | | yes | Required for 'make menuconfig'
+libncursesw5-dev | | yes | Required for 'make menuconfig'
+graphviz | | yes | Required for 'make doc'
+imagemagick | | yes | Required for 'make doc'
 
 ## Node types dependencies
 Nodetype | Dependency | version | optional | comment
