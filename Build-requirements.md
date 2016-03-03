@@ -11,6 +11,7 @@ graphviz | | yes | Required for 'make doc'
 imagemagick | | yes | Required for 'make doc'
 bzip2 | | yes | Required for 'make doc'
 doxygen | | yes | Required for 'make doc'
+gawk | | yes | Required for 'make doc'. others as mawk and original-awk lack "-e" option used in the Makefile
 
 ## Node types dependencies
 Nodetype | Dependency | version | optional | comment
