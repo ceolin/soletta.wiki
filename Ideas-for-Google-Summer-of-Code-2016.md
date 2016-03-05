@@ -31,6 +31,7 @@ Please use the [proposal template](#idea-template-title) when submitting. We sug
     * [Write a suite of missing communication nodes](#write-a-suite-of-missing-communication-nodes)
   * Others
     * [Add support to machine learning services](#add-support-to-machine-learning-services)
+    * [Add initial media element support to Soletta](#add-initial-media-element-support-to-soletta)
 
 # Templates
 
@@ -393,3 +394,23 @@ So this idea consist to add one or more backends for machine learning services, 
 
 Requirements:
  * Machine Learning knowledge isn't mandatory, but may help to speed up things.
+
+## Add initial media element support to Soletta
+
+Soletta is missing media element support which would be very useful in some IoT applications.
+
+This task would consist of writing basic audio and video end points (sink and sources) to Soletta to be used 
+either through Soletta C-API or with Soletta flow based programming.
+
+As this task could be very tedious it should be started with a minimal requirement like "record raw audio with fixed parameters into a file". If the implementation proceeds fast the student can move to video, more advanced media pipeline, cloud interfaces, wireless sensors etc. 
+
+This task is mainly intended for Linux-type full featured operating systems, which means the student can do the implementation with a main stream laptop (which usually has audio and probably camera also). Again if the task proceeds fast there's a possibility to move to smaller operating systems and micro controllers. 
+
+**Mentors: Bruno Dilly, Jaska Uimonen**
+
+**Difficulty: Medium to Hard**
+
+Requirements:
+ * Knowing C is mandatory
+ * Basic knowledge of audio and video formats and processing will help.
+ * Previous knowledge of linux media API's like alsa and v4l2 are a plus.
