@@ -1,0 +1,30 @@
+#### Intel Galileo Gen 2
+ - Made with Ostro Project
+ - https://ostroproject.org/
+
+###### Downloading
+1- Access and select the image for Intel Galileo Gen2: https://github.com/solettaproject/meta-soletta/releases/latest
+
+###### Image installation
+ - If pendrive use /dev/sdb*
+ - If sdcard use /dev/mmcblk0*
+
+0- Extract the tar file
+1- xzcat ostro-image-intel-quark.dsk.xz | sudo dd of=/dev/sdb bs=512k
+
+###### Booting Image
+1- Put the mico sd-card/pendrive in Galileo
+2- Folow this tutorial to configure your FTDI cable: https://software.intel.com/en-us/get-started-galileo-linux-step2#gen2
+2.1 - Access serial console on Linux: https://software.intel.com/en-us/blogs/2014/03/15/start-serial-console-on-galileo-using-linux-w-usb-uart-ftdi-cable
+2.2 - Access serial console on Windows: https://software.intel.com/en-us/articles/getting-started-with-the-intel-galileo-board-on-windows
+
+###### Accessing Soletta Dev-App
+1- Connect your galileo in a network
+2- Get galileo IP address running the command
+
+        ifconfig -a
+
+3- In a web browser type: http://GALILEO_IP_ADDRESS:8080
+
+###### About Soletta Dev-App project
+https://github.com/solettaproject/soletta-dev-app/wiki
