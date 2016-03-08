@@ -3,6 +3,7 @@
 
 ###### Image installation
 0- Uncrompress image
+
 1- You have now two options using Intel Flash Utility Tool or using the Script
 
 ##### Intel Flash Utility Tool
