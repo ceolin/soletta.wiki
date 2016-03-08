@@ -1,7 +1,3 @@
-#### Intel Galileo Gen 2
- - Made with Ostro Project
- - https://ostroproject.org/
-
 ###### Downloading
 1- Access and select the image for Intel Galileo Gen2: https://github.com/solettaproject/meta-soletta/releases/latest
 
